@@ -10,11 +10,40 @@ msgstr ""
 msgid "{feature ID}"
 msgstr ""
 
-#: api_import.py:64
+#: api_import.py:65
 msgid "The file '{0}' does not contain a <body> element and cannot be processed."
 msgstr ""
 
-#: nodepkg/description-editor/plugin.ts:12
+#: nodepkg/description-editor/plugin.ts:15
 #: nodepkg/description-view/DescriptionView.tsx:16
 msgid "Description"
 msgstr "Апісанне"
+
+#: nodepkg/description-manage/DescriptionManageWidget.tsx:4
+msgid "Export descriptions to ZIP archive"
+msgstr ""
+
+#: nodepkg/description-manage/DescriptionManageWidget.tsx:5
+msgid ""
+"Use export to copy feature descriptions between different layers or to create"
+" a backup. The resulting ZIP archive will contain one HTML file per feature, "
+"named after the feature ID."
+msgstr ""
+
+#: nodepkg/description-manage/DescriptionManageWidget.tsx:8
+msgid "Import descriptions from ZIP archive"
+msgstr ""
+
+#: nodepkg/description-manage/DescriptionManageWidget.tsx:9
+msgid ""
+"Upload a ZIP archive to batch update feature descriptions. An archive must "
+"contain one HTML file per feature, named after the feature ID."
+msgstr ""
+
+#: nodepkg/description-manage/DescriptionManageWidget.tsx:12
+msgid "Delete existing descriptions"
+msgstr ""
+
+#: nodepkg/resource-action-plugin.tsx:12 view.py:20
+msgid "Manage descriptions"
+msgstr ""

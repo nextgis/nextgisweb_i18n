@@ -1,86 +1,90 @@
-#: component.py:94
+#: component.py:345
 msgid "NextGIS geoinformation system"
 msgstr "Sistema informativo territoriale NextGIS"
 
-#: component.py:289
-msgid "CPU"
-msgstr "CPU"
-
-#: component.py:291
-msgid "RAM"
-msgstr "RAM"
-
-#: component.py:293
-msgid "Linux kernel"
-msgstr "Kernel linux"
-
-#: component.py:295
-msgid "OS distribution"
-msgstr "Distribuzione"
-
-#: component.py:323
-msgid "Instance ID"
-msgstr ""
-
-#: component.py:327
-msgid "Last backup"
-msgstr ""
-
-#: component.py:331
-msgid "Last maintenance"
-msgstr ""
-
-#: exception.py:67
+#: exception.py:68
 msgid "Validation error"
 msgstr "Errore di validazione"
 
-#: exception.py:72
+#: exception.py:73
 msgid "Forbidden"
 msgstr ""
 
-#: exception.py:78
+#: exception.py:79
 msgid "Insufficient permissions"
 msgstr "Permessi insufficienti"
 
-#: exception.py:84
+#: exception.py:85
 msgid "Operational error"
 msgstr "Errore operativo"
 
-#: exception.py:89
+#: exception.py:90
 msgid "External service error"
 msgstr ""
 
-#: exception.py:98
+#: exception.py:91
+msgid "An error occurred while accessing an external service."
+msgstr ""
+
+#: exception.py:100
 msgid "Not configured"
 msgstr ""
 
-#: fontconfig.py:111
+#: fontconfig.py:116
 msgid "Font not found: {}!"
 msgstr ""
 
-#: storage.py:310
+#: storage.py:316
 msgid "Storage full"
 msgstr ""
 
-#: storage.py:312
+#: storage.py:318
 msgid ""
 "The operation cannot be completed because the storage is over limit by "
 "{excess_size}. You currently have {storage_used} of {storage_limit} used. "
 "Free up some storage space before proceeding."
 msgstr ""
 
-#: storage.py:332
+#: storage.py:338
 msgid "Not enough storage"
 msgstr ""
 
-#: storage.py:334
+#: storage.py:340
 msgid ""
 "This operation requires %s of storage and can't be performed because only %s "
 "available."
 msgstr ""
 
-#: storage.py:355
+#: storage.py:361
 msgid "Estimation is already running"
+msgstr ""
+
+#: sys_info.py:56
+msgid "CPU"
+msgstr "CPU"
+
+#: sys_info.py:58
+msgid "RAM"
+msgstr "RAM"
+
+#: sys_info.py:60
+msgid "Linux kernel"
+msgstr "Kernel linux"
+
+#: sys_info.py:62
+msgid "OS distribution"
+msgstr "Distribuzione"
+
+#: sys_info.py:90
+msgid "Instance ID"
+msgstr ""
+
+#: sys_info.py:94
+msgid "Last backup"
+msgstr ""
+
+#: sys_info.py:98
+msgid "Last maintenance"
 msgstr ""
 
 #: test/test_exception.py:28

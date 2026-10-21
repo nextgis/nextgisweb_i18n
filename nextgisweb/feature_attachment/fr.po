@@ -20,10 +20,6 @@ msgstr ""
 msgid "File '{}' isn't found in the archive."
 msgstr ""
 
-#: component.py:14
-msgid "Feature attachments"
-msgstr "Caractéristiques des pièces jointes"
-
 #: exception.py:7
 msgid "Attachment not found"
 msgstr "Pièce jointe introuvable"
@@ -36,9 +32,13 @@ msgstr "La pièce jointe avec id = %d n'a pas été trouvée dans l'entité avec
 msgid "The attachment may have been deleted or an error in the address."
 msgstr "La pièce jointe a peut-être été supprimée ou une erreur dans l'adresse."
 
+#: model.py:260
+msgid "Feature attachments"
+msgstr "Caractéristiques des pièces jointes"
+
 #: nodepkg/attachment-bundle/ol-control/plugin.ts:16
 #: nodepkg/attachment-bundle/ol-control/plugin.ts:18
-#: nodepkg/attachment-editor/plugin.ts:12
+#: nodepkg/attachment-editor/plugin.ts:15
 #: nodepkg/attachment-table-view/AttachmentTableView.tsx:23
 msgid "Attachments"
 msgstr "Pièces jointes"
@@ -67,22 +67,26 @@ msgstr "Aucune pièce jointe"
 msgid "Download all attachments"
 msgstr "Télécharger toutes les pièces jointes"
 
-#: nodepkg/attachment-editor/AttachmentEditor.tsx:138
+#: nodepkg/attachment-editor/AttachmentEditor.tsx:144
 #: nodepkg/attachment-table/AttachmentTable.tsx:41
 msgid "File name"
 msgstr "Nom de fichier"
 
-#: nodepkg/attachment-editor/AttachmentEditor.tsx:144
+#: nodepkg/attachment-editor/AttachmentEditor.tsx:150
 #: nodepkg/attachment-table/AttachmentTable.tsx:59
 msgid "Size"
 msgstr "Taille"
 
-#: nodepkg/attachment-editor/AttachmentEditor.tsx:150
+#: nodepkg/attachment-editor/AttachmentEditor.tsx:156
 #: nodepkg/attachment-table/AttachmentTable.tsx:74
 msgid "Description"
 msgstr "Description"
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:54
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:4
+msgid "Export attachments to ZIP archive"
+msgstr "Exporter les pièces jointes vers une archive ZIP"
+
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:5
 msgid ""
 "Use export to copy feature attachments between different layers or to create "
 "a backup. The resulting ZIP archive will contain all of the attachments put "
@@ -90,48 +94,24 @@ msgid ""
 "separate JSON file."
 msgstr ""
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:64
-msgid "Export attachments to ZIP archive"
-msgstr "Exporter les pièces jointes vers une archive ZIP"
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:8
+msgid "Import attachments from ZIP archive"
+msgstr "Importer des pièces jointes à partir d'une archive ZIP"
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:82
-msgid "Back to resource"
-msgstr "Retour à la ressource"
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:84
-msgid "Close"
-msgstr "Fermer"
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:87
-msgid "The archive has been successfully imported."
-msgstr "L'archive a été importée avec succès."
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:89
-msgid "Attachments imported - {i}, skipped - {s}."
-msgstr "Pièces jointes importées - {i}, ignorées - {s}."
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:124
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:9
 msgid ""
 "Upload a ZIP archive to batch append attachments to existing features. An "
 "archive must contain directories named after feature IDs. Each directory can "
 "contain one or many attachments. Duplicates will be ignored."
 msgstr ""
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:133
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:12
 msgid "Delete existing attachments"
 msgstr "Supprimer les pièces jointes existantes"
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:158
-msgid "Import attachments from ZIP archive"
-msgstr "Importer des pièces jointes à partir d'une archive ZIP"
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:170
-msgid "Export"
-msgstr "Exporter"
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:175
-msgid "Import"
-msgstr "Importer"
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:13
+msgid "Attachments imported - {i}, skipped - {s}."
+msgstr "Pièces jointes importées - {i}, ignorées - {s}."
 
 #: nodepkg/attachment-table/AttachmentTable.tsx:51
 msgid "Unnamed"
@@ -141,7 +121,7 @@ msgstr "Anonyme"
 msgid "MIME type"
 msgstr "Type MIME"
 
-#: nodepkg/image-thumbnail/component/AttachmentPreviewToolbar.tsx:34
+#: nodepkg/image-thumbnail/component/AttachmentPreviewToolbar.tsx:36
 msgid "Toggle panorama viewer"
 msgstr "Activer/désactiver la visionneuse de panorama"
 

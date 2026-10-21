@@ -1,4 +1,9 @@
-#: api.py:447
+#: api.py:210
+#, python-brace-format
+msgid "Resource #{} is referenced with other resources."
+msgstr ""
+
+#: api.py:481
 msgid "Permission not found"
 msgstr "Разрешителното не е открито"
 
@@ -7,7 +12,7 @@ msgid "Resource ID"
 msgstr ""
 
 #: attr/resource.py:110 nodepkg/page/search/ResultsTable.tsx:17
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:145
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:190
 msgid "Type"
 msgstr "Тип"
 
@@ -16,40 +21,40 @@ msgid "Keyname"
 msgstr "Ключ"
 
 #: attr/resource.py:118 nodepkg/effective-permissions/EffectivePermissions.tsx:15
-msgid "Yes"
-msgstr "Да"
-
-#: attr/resource.py:118 nodepkg/effective-permissions/EffectivePermissions.tsx:15
 msgid "No"
 msgstr "Не"
 
+#: attr/resource.py:118 nodepkg/effective-permissions/EffectivePermissions.tsx:15
+msgid "Yes"
+msgstr "Да"
+
 #: attr/resource.py:121 nodepkg/editor-widget/EditorWidget.tsx:46
 #: nodepkg/page/search/ResultsTable.tsx:18
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:152
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:197
 msgid "Owner"
 msgstr "Собственик"
 
-#: category.py:38
+#: category.py:41
 msgid "Layers and styles"
 msgstr "Слоеве и стили"
 
-#: category.py:43
+#: category.py:46
 msgid "Maps and services"
 msgstr "Карти и услуги"
 
-#: category.py:48
+#: category.py:51
 msgid "Field data collection"
 msgstr "Събиране на данни"
 
-#: category.py:53 scope.py:39
+#: category.py:56 scope.py:39
 msgid "External connections"
 msgstr "Външни връзки"
 
-#: category.py:58
+#: category.py:61
 msgid "Miscellaneous"
 msgstr "Други ресурси"
 
-#: component.py:130
+#: component.py:166
 msgid "Main resource group"
 msgstr "Основна група ресурси"
 
@@ -136,19 +141,19 @@ msgstr "Превишен допустим брой ресурси: изискв�
 msgid "Resource type - {}."
 msgstr "Тип на ресурс е {}."
 
-#: favorite/__init__.py:8
+#: favorite/__init__.py:15
 msgid "Go to"
 msgstr "Премини към"
 
-#: favorite/__init__.py:9 nodepkg/favorite/FavoritePage.tsx:366
+#: favorite/__init__.py:16 nodepkg/favorite/FavoritePage.tsx:395
 msgid "Edit"
 msgstr "Редактиране"
 
-#: favorite/view.py:14 nodepkg/favorite/Avatar.tsx:54
+#: favorite/view.py:24 nodepkg/favorite/Avatar.tsx:54
 msgid "Favorites"
 msgstr "Предпочитани"
 
-#: home.py:22
+#: home.py:24
 msgid "User resources"
 msgstr "Потребителски ресурси"
 
@@ -157,38 +162,38 @@ msgstr "Потребителски ресурси"
 msgid "Resource"
 msgstr "Ресурс"
 
-#: model.py:309
+#: model.py:400
 msgid "Resource can not be a parent himself."
 msgstr "Ресурсът не може да е родител за самия себе си."
 
-#: model.py:322
+#: model.py:413
 msgid "Resource keyname is not unique."
 msgstr "Ключовото име на ресурса не е уникално."
 
-#: model.py:354
+#: model.py:445
 msgid "Default style"
 msgstr "Стандартен стил"
 
-#: model.py:472
+#: model.py:618
 msgid "Resource can not be without a parent."
 msgstr "Ресурсът трябва да има родител."
 
-#: model.py:475
+#: model.py:621
 #, python-brace-format
 msgid "You are not allowed to create or move a resource of type '{}' here."
 msgstr "Тук не може да създавате или да премествате ресурси от тип '{}'."
 
-#: model.py:483
+#: model.py:629
 #, python-format
 msgid "You are not allowed to manage children of resource with id = %d."
 msgstr "Не можете да управлявате дъщерните ресурси с id = %d."
 
-#: model.py:495
+#: model.py:641
 #, python-format
 msgid "Resource can not be a child of resource id = %d."
 msgstr "Ресурсът не може да е дъщерен на този с id = %d."
 
-#: model.py:571
+#: model.py:717
 #, python-brace-format
 msgid ""
 "Unable to revoke '{permission}' permission for '{user}' as the user belongs "
@@ -199,14 +204,24 @@ msgstr ""
 "тъй като е в група Администратори. Администраторите трябва винаги да имат "
 "възможност да управляват правата."
 
-#: model.py:669
+#: model.py:816
 msgid "Resource group"
 msgstr "Група ресурси"
+
+#: nodepkg/component/ResourceActionModal.tsx:10
+msgid "Open in new tab"
+msgstr ""
+
+#: nodepkg/component/ResourceActionModal.tsx:11
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:121
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:122
+msgid "Close"
+msgstr ""
 
 #: nodepkg/component/resource-picker/ResourcePickerChildren.tsx:32
 #: nodepkg/editor-widget/EditorWidget.tsx:19
 #: nodepkg/page/search/ResultsTable.tsx:16
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:131
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:176
 msgid "Display name"
 msgstr "Показвано име"
 
@@ -230,6 +245,17 @@ msgstr "Към началната група"
 msgid "Refresh"
 msgstr "Опресняване"
 
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:31
+msgid "Back"
+msgstr ""
+
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:64
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:65
+#: nodepkg/page/search/ResourceSearchPage.tsx:19
+#: nodepkg/resource-section/main/CreateResourceModal.tsx:21
+msgid "Search"
+msgstr "Търсене"
+
 #: nodepkg/component/resource-picker/pickToFocusTable.tsx:51
 #: nodepkg/permissions-widget/PermissionsWidget.tsx:27
 msgid "Add"
@@ -243,11 +269,11 @@ msgstr "Използвай тази група"
 msgid "Pick selected"
 msgstr "Използвай избраното"
 
-#: nodepkg/composite/CompositeStore.ts:244
+#: nodepkg/composite/CompositeStore.ts:257
 msgid "Errors found during data validation. Tabs with errors marked in red."
 msgstr "Грешки при валидиране на данните. Табовете, съдържащи грешки, са в червено."
 
-#: nodepkg/composite/CompositeStore.ts:247
+#: nodepkg/composite/CompositeStore.ts:260
 msgid "Validation error"
 msgstr "Грешка при валидация"
 
@@ -281,7 +307,7 @@ msgid "Close without saving"
 msgstr ""
 
 #: nodepkg/composite/CompositeWidgetModal.tsx:114
-#: nodepkg/delete-page/DeletePage.tsx:120
+#: nodepkg/delete-page/DeletePage.tsx:156
 msgid "Cancel"
 msgstr "Откажи"
 
@@ -289,65 +315,94 @@ msgstr "Откажи"
 msgid "Resource export"
 msgstr "Експорт на ресурса"
 
-#: nodepkg/delete-page/DeletePageModal.tsx:18
-msgid "Confirmation required"
-msgstr "Изисква се потвърждение"
+#: nodepkg/delete-page/DeleteMessage.tsx:8
+msgid "resource"
+msgid_plural "resources"
+msgstr[0] "ресурс"
+msgstr[1] ""
 
-#: nodepkg/delete-page/util.ts:5
+#: nodepkg/delete-page/DeleteMessage.tsx:11
+#, python-brace-format
+msgid "{} resource"
+msgid_plural "{} resources"
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:14
+#, python-brace-format
+msgid "{} selected resource"
+msgid_plural "{} selected resources"
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:24
+msgid "You may not have sufficient permissions, or other resources may reference it."
+msgid_plural ""
+"You may not have sufficient permissions, or other resources may reference "
+"them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:31
+msgid "This action is irreversible, and the resource will be permanently deleted."
+msgid_plural "This action is irreversible, and the resources will be permanently deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:49
+#, python-brace-format
+msgid "Including child resources, a total of {} will be deleted."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:84
+#, python-brace-format
+msgid "The selected resource{} cannot be deleted."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:94
+#, python-brace-format
+msgid "None of the {} selected resource can be deleted."
+msgid_plural "None of the {} selected resources can be deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:113
+#, python-brace-format
+msgid "Please confirm the deletion of the selected resource{}."
+msgid_plural "Please confirm the deletion of the selected resources."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:131
+#, python-brace-format
+msgid "Please confirm the deletion of {}."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:146
+#, python-brace-format
+msgid "Please confirm the deletion of {a} out of {s} selected."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:154
+msgid ""
+"The remaining resource cannot be deleted, you may not have sufficient "
+"permissions, or other resources may reference it."
+msgid_plural ""
+"The remaining resources cannot be deleted, you may not have sufficient "
+"permissions, or other resources may reference them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeletePage.tsx:23
 #, python-brace-format
 msgid "Delete {} resource"
 msgid_plural "Delete {} resources"
 msgstr[0] "Изтрий {} ресурс"
 msgstr[1] ""
 
-#: nodepkg/delete-page/util.ts:13
-msgid "resource"
-msgid_plural "resources"
-msgstr[0] "ресурс"
-msgstr[1] ""
-
-#: nodepkg/delete-page/util.ts:20
-msgid ""
-"The selected resource cannot be deleted. You may not have sufficient "
-"permissions, or this resource is being referenced by other resources."
-msgstr ""
-"Избраният ресурс не може да е изтрит. Нямате достатъчни права или други "
-"ресурси препращат към този."
-
-#: nodepkg/delete-page/util.ts:24
-msgid ""
-"Please confirm the deletion of the selected resource. This action is "
-"irreversible, and the resource will be permanently deleted."
-msgstr ""
-"Потвърдете изтриването на избрания ресурс. Действието е неотменимо, ресурсът "
-"ще бъде изтрит завинаги."
-
-#: nodepkg/delete-page/util.ts:29
-msgid ""
-"Please confirm the deletion of the selected resource and all its child "
-"resources."
-msgstr "Потвърдете изтриване на избрания ресурс и всичките негови подресурси."
-
-#: nodepkg/delete-page/util.ts:33
-#, python-brace-format
-msgid "{} resource will be permanently deleted."
-msgid_plural "{} resources will be permanently deleted."
-msgstr[0] "{} ресурс ще е изтрит завинаги."
-msgstr[1] ""
-
-#: nodepkg/delete-page/util.ts:41
-#, python-brace-format
-msgid "{} resource cannot be deleted."
-msgid_plural "{} resources cannot be deleted."
-msgstr[0] "{} ресурс не може да е изтрит."
-msgstr[1] ""
-
-#: nodepkg/delete-page/util.ts:47
-#, python-brace-format
-msgid "Please confirm the permanent deletion of {} resource."
-msgid_plural "Please confirm the permanent deletion of {} resources."
-msgstr[0] "Потвърдете окончателно изтриване на {} ресурс."
-msgstr[1] ""
+#: nodepkg/delete-page/DeletePageModal.tsx:18
+msgid "Confirmation required"
+msgstr "Изисква се потвърждение"
 
 #: nodepkg/description-editor/DescriptionEditorWidget.tsx:30
 msgid "Description"
@@ -360,6 +415,10 @@ msgstr "Идентификатор за интеграция чрез API (по 
 #: nodepkg/editor-widget/EditorWidget.tsx:30
 msgid "Parent"
 msgstr "Родител"
+
+#: nodepkg/export-modal/ExportModal.tsx:46
+msgid "Export"
+msgstr ""
 
 #: nodepkg/export-settings/ExportSettings.tsx:19
 msgid ""
@@ -402,7 +461,7 @@ msgstr ""
 "Нито един ресурс още не е добавен. Натиснете звездичка ({}) в менюто на "
 "потребителя за за добавите ресурс тук."
 
-#: nodepkg/favorite/FavoritePage.tsx:366
+#: nodepkg/favorite/FavoritePage.tsx:395
 msgid "Done"
 msgstr "Готово"
 
@@ -428,19 +487,15 @@ msgid_plural "{} resources have been moved"
 msgstr[0] "Ресурсът е преместен"
 msgstr[1] ""
 
-#: nodepkg/hook/useResourceNotify.ts:61
-msgid "Please confirm resource deletion. This action cannot be undone."
-msgstr "Потвърдете изтриване на ресурса. Това действие не може да се отмени."
-
-#: nodepkg/page/search/FilterBar.tsx:18
+#: nodepkg/page/search/FilterBar.tsx:17
 msgid "All resource types"
 msgstr ""
 
-#: nodepkg/page/search/FilterBar.tsx:19
+#: nodepkg/page/search/FilterBar.tsx:18
 msgid "All owners"
 msgstr ""
 
-#: nodepkg/page/search/FilterBar.tsx:20
+#: nodepkg/page/search/FilterBar.tsx:19
 msgid "Root resource"
 msgstr ""
 
@@ -476,25 +531,20 @@ msgstr ""
 msgid "Duplicate key"
 msgstr ""
 
-#: nodepkg/page/search/ResourceSearchPage.tsx:18
-#: nodepkg/resource-section/main/CreateResourceModal.tsx:21
-msgid "Search"
-msgstr "Търсене"
-
-#: nodepkg/page/search/ResourceSearchPage.tsx:19
+#: nodepkg/page/search/ResourceSearchPage.tsx:20
 msgid "Filter by display name"
 msgstr ""
 
-#: nodepkg/page/search/ResourceSearchPage.tsx:20
+#: nodepkg/page/search/ResourceSearchPage.tsx:21
 msgid "Advanced filters"
 msgstr ""
 
-#: nodepkg/page/search/ResourceSearchPage.tsx:21
+#: nodepkg/page/search/ResourceSearchPage.tsx:22
 msgid "Found"
 msgstr ""
 
 #: nodepkg/page/search/ResultsTable.tsx:19
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:160
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:205
 msgid "Created"
 msgstr "Създаден"
 
@@ -555,7 +605,7 @@ msgid "Update"
 msgstr "Актуализиране"
 
 #: nodepkg/resource-action-plugin.tsx:39
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:225
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:185
 msgid "Delete"
 msgstr "Премахване"
 
@@ -569,7 +619,28 @@ msgstr "Разрешителни за потребители"
 msgid "JSON view"
 msgstr "Преглед в JSON"
 
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:178
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:32
+msgid "No access to resources"
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:33
+msgid ""
+"You do not have permission to view resources here. Access may have been "
+"intentionally restricted or configured incorrectly. If you believe you should"
+" have access, please contact Web GIS administrator."
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:34
+msgid ""
+"You are not authorized. Sign in to check whether you have access to resources"
+" here, or contact Web GIS administrator for more information."
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:35
+msgid "Contact Web GIS administrator"
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:223
 msgid "Volume"
 msgstr "Обем"
 
@@ -577,43 +648,35 @@ msgstr "Обем"
 msgid "Moving resources"
 msgstr "Преместване на ресурси"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:160
-msgid "Deleting resources"
-msgstr "Изтриване на ресурси"
-
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:186
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:152
 msgid "Turn off multiple selection"
 msgstr "Изключи избиране на няколко ресурса"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:187
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:153
 msgid "Select multiple resources"
 msgstr "Избиране на няколко ресурса"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:197
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:163
 msgid "Hide resource volume"
 msgstr ""
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:198
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:164
 msgid "Show resource volume"
 msgstr ""
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:210
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:176
 msgid "Hide resource creation date"
 msgstr "Скрий дата на създаването"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:211
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:177
 msgid "Show resource creation date"
 msgstr "Покажи дата на създаването на ресурса"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:231
-msgid "Not all of the selected can be deleted."
-msgstr "Не всички избрани ресурси може да бъдат изтрити."
-
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:245
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:193
 msgid "Move"
 msgstr "Премести"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:264
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:212
 msgid "Export vector layers"
 msgstr "Експорт на векторни слоеве"
 
@@ -633,8 +696,8 @@ msgstr "Научи повече"
 msgid "External access"
 msgstr "Външен достъп"
 
-#: nodepkg/resource-section/main/CreateResourceButton.tsx:7
-#: nodepkg/resource-section/main/CreateResourceModal.tsx:20 view.py:198
+#: nodepkg/resource-section/main/CreateResourceButton.tsx:9
+#: nodepkg/resource-section/main/CreateResourceModal.tsx:20 view.py:195
 msgid "Create resource"
 msgstr "Създай ресурс"
 
@@ -646,15 +709,15 @@ msgstr "Всички"
 msgid "Extra"
 msgstr "Друго"
 
-#: nodepkg/resources-filter/ResourcesFilter.tsx:137
+#: nodepkg/resources-filter/ResourcesFilter.tsx:141
 msgid "Resources not found"
 msgstr "Ресурсите не са открити"
 
-#: nodepkg/resources-filter/ResourcesFilter.tsx:144
+#: nodepkg/resources-filter/ResourcesFilter.tsx:150
 msgid "Search resources"
 msgstr "Търсене на ресурси"
 
-#: nodepkg/resources-filter/ResourcesFilter.tsx:146
+#: nodepkg/resources-filter/ResourcesFilter.tsx:153
 msgid "Advanced search"
 msgstr ""
 
@@ -731,11 +794,11 @@ msgctxt "permission"
 msgid "Configure service"
 msgstr "Конфигуриране на услугата"
 
-#: view.py:128
+#: view.py:127
 msgid "Resource search"
 msgstr ""
 
-#: view.py:210
+#: view.py:207
 msgid "Update resource"
 msgstr "Актуализиране на ресурс"
 
@@ -743,7 +806,7 @@ msgstr "Актуализиране на ресурс"
 msgid "Delete resource"
 msgstr "Премахни ресурс"
 
-#: view.py:290
+#: view.py:283
 #, python-format
 msgid "Insufficient '%s' permission in scope '%s' on resource id = %d."
 msgstr "Недостатъчни права '%s' в мащаба '%s' за ресурса id = %d."

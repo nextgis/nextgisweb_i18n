@@ -1,20 +1,32 @@
-#: api.py:170
+#: api.py:173
 msgid "System SRS cannot be deleted."
 msgstr ""
 
-#: api.py:191
+#: api.py:194
 msgid "Invalid SRS definition!"
 msgstr "Definizione SR invalida!"
 
-#: api.py:426
+#: api.py:352
+msgid "The remote server returned an unexpected HTTP status code ({})."
+msgstr ""
+
+#: api.py:360
+msgid "Unable to get a response from the remote server."
+msgstr ""
+
+#: api.py:368
+msgid "Failed to parse the JSON response from the remote server."
+msgstr ""
+
+#: api.py:460
 msgid "SRS authority attributes must be defined while importing from the catalog."
 msgstr ""
 
-#: api.py:448
+#: api.py:482
 msgid "SRS #{} already exists."
 msgstr ""
 
-#: model.py:69 model.py:70 nodepkg/control-panel-plugin.tsx:33 view.py:18
+#: model.py:69 model.py:70 nodepkg/control-panel-plugin.tsx:33 view.py:22
 msgid "Spatial reference systems"
 msgstr "Sistemi di riferimento spaziale"
 
@@ -24,7 +36,7 @@ msgstr "Definizione OGC WKT invalida!"
 
 #: nodepkg/catalog-browse/CatalogBrowse.tsx:91
 #: nodepkg/catalog-import/CatalogImport.tsx:30 nodepkg/srs-browse/SrsBrowse.tsx:37
-#: nodepkg/srs-widget/SRSWidget.tsx:30
+#: nodepkg/srs-widget/SRSWidget.tsx:35
 msgid "Display name"
 msgstr "Nome visualizzato"
 
@@ -32,7 +44,7 @@ msgstr "Nome visualizzato"
 msgid "Show in catalog"
 msgstr ""
 
-#: nodepkg/catalog-browse/CatalogBrowse.tsx:113 nodepkg/srs-widget/SRSWidget.tsx:36
+#: nodepkg/catalog-browse/CatalogBrowse.tsx:113 nodepkg/srs-widget/SRSWidget.tsx:41
 msgid "Authority and code"
 msgstr ""
 
@@ -53,7 +65,7 @@ msgstr "Latitudine"
 msgid "Longitude"
 msgstr "Longitudine"
 
-#: nodepkg/catalog-import/CatalogImport.tsx:35 nodepkg/srs-widget/SRSWidget.tsx:44
+#: nodepkg/catalog-import/CatalogImport.tsx:35 nodepkg/srs-widget/SRSWidget.tsx:48
 msgid "OGC WKT definition"
 msgstr "Definizione OGC WKT"
 
@@ -85,7 +97,7 @@ msgstr "Formato"
 msgid "Definition"
 msgstr "Definizione"
 
-#: nodepkg/srs-widget/SRSWidget.tsx:85 nodepkg/srs-widget/SRSWidget.tsx:113
+#: nodepkg/srs-widget/SRSWidget.tsx:22 nodepkg/srs-widget/SRSWidget.tsx:118
 msgid "Import definition"
 msgstr "Importa definizione"
 
@@ -105,14 +117,14 @@ msgstr "Sistema di riferimento spaziale MapInfo invalido: %s"
 msgid "Unknown spatial reference system format: %s!"
 msgstr "Formato di sistema di riferimento spaziale sconosciuto: %s!"
 
-#: view.py:28
+#: view.py:32
 msgid "Create new Spatial reference system"
 msgstr "Crea un nuovo sistema di riferimento spaziale."
 
-#: view.py:49
+#: view.py:52
 msgid "Spatial reference system catalog"
 msgstr "Catalogo dei sistemi di riferimento spaziali"
 
-#: view.py:61
+#: view.py:63
 msgid "Spatial reference system"
 msgstr "Sistemi di riferimento spaziale"

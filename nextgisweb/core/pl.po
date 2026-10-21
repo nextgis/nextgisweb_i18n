@@ -1,87 +1,91 @@
-#: component.py:94
+#: component.py:345
 msgid "NextGIS geoinformation system"
 msgstr "System geoinformacji NextGIS"
 
-#: component.py:289
-msgid "CPU"
-msgstr "CPU"
-
-#: component.py:291
-msgid "RAM"
-msgstr "RAM"
-
-#: component.py:293
-msgid "Linux kernel"
-msgstr "Jądro systemu Linux"
-
-#: component.py:295
-msgid "OS distribution"
-msgstr "Dystrybucja systemu operacyjnego"
-
-#: component.py:323
-msgid "Instance ID"
-msgstr ""
-
-#: component.py:327
-msgid "Last backup"
-msgstr "Ostatnia kopia zapasowa"
-
-#: component.py:331
-msgid "Last maintenance"
-msgstr "Ostatnia konserwacja"
-
-#: exception.py:67
+#: exception.py:68
 msgid "Validation error"
 msgstr "Błąd walidacji"
 
-#: exception.py:72
+#: exception.py:73
 msgid "Forbidden"
 msgstr "Zabronione"
 
-#: exception.py:78
+#: exception.py:79
 msgid "Insufficient permissions"
 msgstr "Niewystarczające uprawnienia"
 
-#: exception.py:84
+#: exception.py:85
 msgid "Operational error"
 msgstr "Błąd operacyjny"
 
-#: exception.py:89
+#: exception.py:90
 msgid "External service error"
 msgstr "Błąd usługi zewnętrznej"
 
-#: exception.py:98
+#: exception.py:91
+msgid "An error occurred while accessing an external service."
+msgstr ""
+
+#: exception.py:100
 msgid "Not configured"
 msgstr "Nie skonfigurowano"
 
-#: fontconfig.py:111
+#: fontconfig.py:116
 msgid "Font not found: {}!"
 msgstr "Nie znaleziono czcionki: {}!"
 
-#: storage.py:310
+#: storage.py:316
 msgid "Storage full"
 msgstr "Pamięć pełna"
 
-#: storage.py:312
+#: storage.py:318
 msgid ""
 "The operation cannot be completed because the storage is over limit by "
 "{excess_size}. You currently have {storage_used} of {storage_limit} used. "
 "Free up some storage space before proceeding."
 msgstr ""
 
-#: storage.py:332
+#: storage.py:338
 msgid "Not enough storage"
 msgstr "Za mało pamięci"
 
-#: storage.py:334
+#: storage.py:340
 msgid ""
 "This operation requires %s of storage and can't be performed because only %s "
 "available."
 msgstr "Operacja wymaga %s miejsca, dostępne tylko %s."
 
-#: storage.py:355
+#: storage.py:361
 msgid "Estimation is already running"
 msgstr "Szacowanie już trwa"
+
+#: sys_info.py:56
+msgid "CPU"
+msgstr "CPU"
+
+#: sys_info.py:58
+msgid "RAM"
+msgstr "RAM"
+
+#: sys_info.py:60
+msgid "Linux kernel"
+msgstr "Jądro systemu Linux"
+
+#: sys_info.py:62
+msgid "OS distribution"
+msgstr "Dystrybucja systemu operacyjnego"
+
+#: sys_info.py:90
+msgid "Instance ID"
+msgstr ""
+
+#: sys_info.py:94
+msgid "Last backup"
+msgstr "Ostatnia kopia zapasowa"
+
+#: sys_info.py:98
+msgid "Last maintenance"
+msgstr "Ostatnia konserwacja"
 
 #: test/test_exception.py:28
 msgid "The answer is %d"

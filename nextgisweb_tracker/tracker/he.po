@@ -1,31 +1,40 @@
-#: api/device_types.py:26
-msgid "NextGIS Tracker Hub is unavailable. Try later, please."
-msgstr "מרכז המעקב של NextGIS אינו זמין. אנא נסה מאוחר יותר."
-
-#: api/tracks.py:230 nodepkg/reports/report-type/StopsReport.tsx:68
+#: api/tracks.py:251 nodepkg/reports/report-type/StopsReport.tsx:68
 #: nodepkg/webmap/StopsLayer.ts:23
 msgid "Duration"
 msgstr "מֶשֶׁך"
 
-#: component.py:15 nodepkg/control-panel-plugin.tsx:11
-#: nodepkg/reports/Reports.tsx:302 nodepkg/trackers-panel/plugin.tsx:15
-#: plugin.py:29
-msgid "Trackers"
-msgstr "עוקבים"
+#: hub.py:51 hub.py:78
+msgid "Device is not registered on NextGIS Tracker System. Try later, please."
+msgstr "המכשיר אינו רשום במערכת המעקב של NextGIS. נסה מאוחר יותר, בבקשה."
 
-#: model.py:22
+#: hub.py:56
+msgid ""
+"A tracker with this unique identifier is already registered in the Tracking "
+"system."
+msgstr "מכשיר מעקב עם מזהה ייחודי זה כבר רשום במערכת המעקב."
+
+#: hub.py:61 hub.py:81
+msgid "NextGIS Tracker System is unavailable. Try later, please."
+msgstr "מערכת המעקב NextGIS אינה זמינה. אנא נסה מאוחר יותר."
+
+#: model.py:24
 msgid "Trackers group"
 msgstr "קבוצת עוקבים"
 
-#: model.py:34
+#: model.py:36
 msgid "Tracker"
 msgstr "גַשָׁשׁ"
 
-#: model.py:52
+#: model.py:54
 msgid "Tracker UID is not unique"
 msgstr "UID של המעקב אינו ייחודי"
 
-#: model.py:78
+#: model.py:78 nodepkg/control-panel-plugin.tsx:11 nodepkg/reports/Reports.tsx:302
+#: nodepkg/trackers-panel/plugin.tsx:15 plugin.py:29
+msgid "Trackers"
+msgstr "עוקבים"
+
+#: model.py:112
 msgid ""
 "The '{}' attribute is immutable and cannot be changed once the tracker is "
 "created."
@@ -361,24 +370,10 @@ msgstr "לוויינים"
 msgid "HDOP"
 msgstr "HDOP"
 
-#: pyramid_tracker/register.py:24 pyramid_tracker/register.py:55
-msgid "Device is not registered on NextGIS Tracker System. Try later, please."
-msgstr "המכשיר אינו רשום במערכת המעקב של NextGIS. נסה מאוחר יותר, בבקשה."
-
-#: pyramid_tracker/register.py:31
-msgid ""
-"A tracker with this unique identifier is already registered in the Tracking "
-"system."
-msgstr "מכשיר מעקב עם מזהה ייחודי זה כבר רשום במערכת המעקב."
-
-#: pyramid_tracker/register.py:35 pyramid_tracker/register.py:58
-msgid "NextGIS Tracker System is unavailable. Try later, please."
-msgstr "מערכת המעקב NextGIS אינה זמינה. אנא נסה מאוחר יותר."
-
-#: view/__init__.py:21
-msgid "Trackers settings"
-msgstr "הגדרות עוקבים"
-
-#: view/reports.py:20
+#: view.py:28
 msgid "Trackers reports"
 msgstr "דוחות עוקבים"
+
+#: view.py:401
+msgid "Trackers settings"
+msgstr "הגדרות עוקבים"

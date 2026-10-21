@@ -1,18 +1,38 @@
-#: model.py:63
+#: model.py:107
 msgid "WMS connection"
 msgstr "WMS připojení"
 
-#: model.py:153
+#: model.py:172
+msgid "Unable to get a response from the remote server."
+msgstr ""
+
+#: model.py:183
+msgid "Failed to parse the XML response from the remote server."
+msgstr ""
+
+#: model.py:208
 msgid "WMS capabilities"
 msgstr "Funkce WMS"
 
-#: model.py:154 nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:166
+#: model.py:209 nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:168
 msgid "Image format"
 msgstr "Formát obrázku"
 
-#: model.py:251
+#: model.py:310
 msgid "WMS layer"
 msgstr "WMS vrstva"
+
+#: model.py:369
+msgid "Image processing error."
+msgstr ""
+
+#: model.py:370
+msgid "Response Content-Type is {}."
+msgstr ""
+
+#: model.py:384
+msgid "The remote server returned an unexpected HTTP status code ({})."
+msgstr ""
 
 #: nodepkg/wmsclient-connection/WmsClientConnectionWidget.tsx:25
 msgid "Query"
@@ -59,32 +79,32 @@ msgid "Skip SSL/TLS certificate verification"
 msgstr ""
 
 #: nodepkg/wmsclient-connection/WmsClientConnectionWidget.tsx:112
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:153
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:155
 msgid "WMS Connection"
 msgstr ""
 
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:85
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:87
 msgid "Add to Web GIS"
 msgstr ""
 
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:177
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:179
 msgid "WMS layers"
 msgstr "Vrstvy WMS"
 
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:186
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:188
 msgid "Remote SRS"
 msgstr ""
 
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:197
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:199
 #: nodepkg/wmsclient-layer/component/VendorParamsModal.tsx:65
 msgid "Vendor parameters"
 msgstr "Parametry dodavatele"
 
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:210
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:212
 msgid "Edit vendor parameters"
 msgstr ""
 
-#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:219
+#: nodepkg/wmsclient-layer/WmsClientLayerWidget.tsx:221
 msgid "WMS Layer"
 msgstr ""
 

@@ -1,87 +1,99 @@
-#: model.py:138 nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:63
+#: model.py:169 nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:60
 msgid "WFS connection"
 msgstr "Connessione WFS"
 
-#: model.py:487 nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:242
+#: model.py:212
+msgid "Unable to get a response from the remote server."
+msgstr ""
+
+#: model.py:221
+msgid "Failed to parse the XML response from the remote server."
+msgstr ""
+
+#: model.py:234
+msgid "The remote server returned an unexpected HTTP status code ({})."
+msgstr ""
+
+#: model.py:556 nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:230
 msgid "WFS layer"
 msgstr "Layer WFS"
 
-#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:26
+#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:22
 msgid "URL"
 msgstr ""
 
-#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:32
+#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:28
 msgid "Username"
 msgstr "Nome utente"
 
-#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:41
+#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:37
 msgid "Password"
 msgstr "Password"
 
-#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:51
+#: nodepkg/wfsclient-connection/WfsClientConnectionWidget.tsx:47
 msgid "Version"
 msgstr "Versione"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerStore.ts:23
+#: nodepkg/wfsclient-layer/WfsClientLayerStore.ts:24
 msgid "Fields need to be updated due to autodetection"
 msgstr ""
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:20
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:18
 msgid "Autodetect"
 msgstr "Individuazione automatica"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:71
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:69
 msgid "Point"
 msgstr "Punto"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:72
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:70
 msgid "Line"
 msgstr "Linea"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:73
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:71
 msgid "Polygon"
 msgstr "Poligono"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:74
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:72
 msgid "Multipoint"
 msgstr "Multipunto"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:75
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:73
 msgid "Multiline"
 msgstr "Multilinea"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:76
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:74
 msgid "Multipolygon"
 msgstr "Multipoligono"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:89
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:87
 msgid "Keep existing definitions untouched"
 msgstr ""
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:90
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:88
 msgid "Update definitions from the server"
 msgstr ""
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:168
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:165
 msgid "Connection"
 msgstr "Connessione"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:180
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:177
 msgid "Layer"
 msgstr "Layer"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:195
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:187
 msgid "SRID"
 msgstr ""
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:203
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:195
 msgid "Geometry column"
 msgstr "Colonna geometria"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:217
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:204
 msgid "Geometry type"
 msgstr "Tipo di geometria"
 
-#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:229
+#: nodepkg/wfsclient-layer/WfsClientLayerWidget.tsx:216
 msgid "Attribute definitions"
 msgstr "Definizione dell'attributo"

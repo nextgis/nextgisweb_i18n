@@ -1,4 +1,9 @@
-#: api.py:447
+#: api.py:210
+#, python-brace-format
+msgid "Resource #{} is referenced with other resources."
+msgstr ""
+
+#: api.py:481
 msgid "Permission not found"
 msgstr "Permission introuvable"
 
@@ -7,7 +12,7 @@ msgid "Resource ID"
 msgstr ""
 
 #: attr/resource.py:110 nodepkg/page/search/ResultsTable.tsx:17
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:145
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:190
 msgid "Type"
 msgstr "Type"
 
@@ -16,40 +21,40 @@ msgid "Keyname"
 msgstr "Nom de clé"
 
 #: attr/resource.py:118 nodepkg/effective-permissions/EffectivePermissions.tsx:15
-msgid "Yes"
-msgstr "Oui"
-
-#: attr/resource.py:118 nodepkg/effective-permissions/EffectivePermissions.tsx:15
 msgid "No"
 msgstr "Non"
 
+#: attr/resource.py:118 nodepkg/effective-permissions/EffectivePermissions.tsx:15
+msgid "Yes"
+msgstr "Oui"
+
 #: attr/resource.py:121 nodepkg/editor-widget/EditorWidget.tsx:46
 #: nodepkg/page/search/ResultsTable.tsx:18
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:152
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:197
 msgid "Owner"
 msgstr "Propriétaire"
 
-#: category.py:38
+#: category.py:41
 msgid "Layers and styles"
 msgstr "Calques et styles"
 
-#: category.py:43
+#: category.py:46
 msgid "Maps and services"
 msgstr "Cartes et services"
 
-#: category.py:48
+#: category.py:51
 msgid "Field data collection"
 msgstr "Collecte de données sur le terrain"
 
-#: category.py:53 scope.py:39
+#: category.py:56 scope.py:39
 msgid "External connections"
 msgstr "Connexions externes"
 
-#: category.py:58
+#: category.py:61
 msgid "Miscellaneous"
 msgstr "Divers"
 
-#: component.py:130
+#: component.py:166
 msgid "Main resource group"
 msgstr "Groupe de ressources principal"
 
@@ -141,19 +146,19 @@ msgstr ""
 msgid "Resource type - {}."
 msgstr "Type de ressource - {}."
 
-#: favorite/__init__.py:8
+#: favorite/__init__.py:15
 msgid "Go to"
 msgstr "Aller à"
 
-#: favorite/__init__.py:9 nodepkg/favorite/FavoritePage.tsx:366
+#: favorite/__init__.py:16 nodepkg/favorite/FavoritePage.tsx:395
 msgid "Edit"
 msgstr "Modifier"
 
-#: favorite/view.py:14 nodepkg/favorite/Avatar.tsx:54
+#: favorite/view.py:24 nodepkg/favorite/Avatar.tsx:54
 msgid "Favorites"
 msgstr "Favoris"
 
-#: home.py:22
+#: home.py:24
 msgid "User resources"
 msgstr "Ressources utilisateur"
 
@@ -162,38 +167,38 @@ msgstr "Ressources utilisateur"
 msgid "Resource"
 msgstr "Ressource"
 
-#: model.py:309
+#: model.py:400
 msgid "Resource can not be a parent himself."
 msgstr "La ressource ne peut pas être un parent lui-même."
 
-#: model.py:322
+#: model.py:413
 msgid "Resource keyname is not unique."
 msgstr "Le nom de clé de la ressource n'est pas unique."
 
-#: model.py:354
+#: model.py:445
 msgid "Default style"
 msgstr "Style par défaut"
 
-#: model.py:472
+#: model.py:618
 msgid "Resource can not be without a parent."
 msgstr "La ressource ne peut pas être sans parent."
 
-#: model.py:475
+#: model.py:621
 #, python-brace-format
 msgid "You are not allowed to create or move a resource of type '{}' here."
 msgstr ""
 
-#: model.py:483
+#: model.py:629
 #, python-format
 msgid "You are not allowed to manage children of resource with id = %d."
 msgstr "Vous n'êtes pas autorisé à gérer les enfants d'une ressource avec id =% d."
 
-#: model.py:495
+#: model.py:641
 #, python-format
 msgid "Resource can not be a child of resource id = %d."
 msgstr "Ressource ne peut pas être un enfant de ressource id =%d."
 
-#: model.py:571
+#: model.py:717
 #, python-brace-format
 msgid ""
 "Unable to revoke '{permission}' permission for '{user}' as the user belongs "
@@ -205,14 +210,24 @@ msgstr ""
 "doivent toujours avoir la possibilité de configurer les autorisations des "
 "ressources."
 
-#: model.py:669
+#: model.py:816
 msgid "Resource group"
 msgstr "Groupe de ressources"
+
+#: nodepkg/component/ResourceActionModal.tsx:10
+msgid "Open in new tab"
+msgstr ""
+
+#: nodepkg/component/ResourceActionModal.tsx:11
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:121
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:122
+msgid "Close"
+msgstr ""
 
 #: nodepkg/component/resource-picker/ResourcePickerChildren.tsx:32
 #: nodepkg/editor-widget/EditorWidget.tsx:19
 #: nodepkg/page/search/ResultsTable.tsx:16
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:131
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:176
 msgid "Display name"
 msgstr "Afficher un nom"
 
@@ -236,6 +251,17 @@ msgstr "Accéder au groupe initial"
 msgid "Refresh"
 msgstr "Rafraîchir"
 
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:31
+msgid "Back"
+msgstr ""
+
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:64
+#: nodepkg/component/resource-picker/ResourcePickerTitle.tsx:65
+#: nodepkg/page/search/ResourceSearchPage.tsx:19
+#: nodepkg/resource-section/main/CreateResourceModal.tsx:21
+msgid "Search"
+msgstr "Recherche"
+
 #: nodepkg/component/resource-picker/pickToFocusTable.tsx:51
 #: nodepkg/permissions-widget/PermissionsWidget.tsx:27
 msgid "Add"
@@ -249,13 +275,13 @@ msgstr "Choisissez ce groupe"
 msgid "Pick selected"
 msgstr "Choisir la sélection"
 
-#: nodepkg/composite/CompositeStore.ts:244
+#: nodepkg/composite/CompositeStore.ts:257
 msgid "Errors found during data validation. Tabs with errors marked in red."
 msgstr ""
 "Les erreurs trouvées lors de la validation des données. Les onglets avec des "
 "erreurs marquées en rouge."
 
-#: nodepkg/composite/CompositeStore.ts:247
+#: nodepkg/composite/CompositeStore.ts:260
 msgid "Validation error"
 msgstr "Erreur de validation"
 
@@ -289,7 +315,7 @@ msgid "Close without saving"
 msgstr ""
 
 #: nodepkg/composite/CompositeWidgetModal.tsx:114
-#: nodepkg/delete-page/DeletePage.tsx:120
+#: nodepkg/delete-page/DeletePage.tsx:156
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -297,61 +323,94 @@ msgstr "Annuler"
 msgid "Resource export"
 msgstr "Exportation de ressources"
 
-#: nodepkg/delete-page/DeletePageModal.tsx:18
-msgid "Confirmation required"
-msgstr "Confirmation requise"
+#: nodepkg/delete-page/DeleteMessage.tsx:8
+msgid "resource"
+msgid_plural "resources"
+msgstr[0] "ressource"
+msgstr[1] ""
 
-#: nodepkg/delete-page/util.ts:5
+#: nodepkg/delete-page/DeleteMessage.tsx:11
+#, python-brace-format
+msgid "{} resource"
+msgid_plural "{} resources"
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:14
+#, python-brace-format
+msgid "{} selected resource"
+msgid_plural "{} selected resources"
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:24
+msgid "You may not have sufficient permissions, or other resources may reference it."
+msgid_plural ""
+"You may not have sufficient permissions, or other resources may reference "
+"them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:31
+msgid "This action is irreversible, and the resource will be permanently deleted."
+msgid_plural "This action is irreversible, and the resources will be permanently deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:49
+#, python-brace-format
+msgid "Including child resources, a total of {} will be deleted."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:84
+#, python-brace-format
+msgid "The selected resource{} cannot be deleted."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:94
+#, python-brace-format
+msgid "None of the {} selected resource can be deleted."
+msgid_plural "None of the {} selected resources can be deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:113
+#, python-brace-format
+msgid "Please confirm the deletion of the selected resource{}."
+msgid_plural "Please confirm the deletion of the selected resources."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:131
+#, python-brace-format
+msgid "Please confirm the deletion of {}."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:146
+#, python-brace-format
+msgid "Please confirm the deletion of {a} out of {s} selected."
+msgstr ""
+
+#: nodepkg/delete-page/DeleteMessage.tsx:154
+msgid ""
+"The remaining resource cannot be deleted, you may not have sufficient "
+"permissions, or other resources may reference it."
+msgid_plural ""
+"The remaining resources cannot be deleted, you may not have sufficient "
+"permissions, or other resources may reference them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: nodepkg/delete-page/DeletePage.tsx:23
 #, python-brace-format
 msgid "Delete {} resource"
 msgid_plural "Delete {} resources"
 msgstr[0] "Supprimer la ressource {}"
 msgstr[1] ""
 
-#: nodepkg/delete-page/util.ts:13
-msgid "resource"
-msgid_plural "resources"
-msgstr[0] "ressource"
-msgstr[1] ""
-
-#: nodepkg/delete-page/util.ts:20
-msgid ""
-"The selected resource cannot be deleted. You may not have sufficient "
-"permissions, or this resource is being referenced by other resources."
-msgstr ""
-
-#: nodepkg/delete-page/util.ts:24
-msgid ""
-"Please confirm the deletion of the selected resource. This action is "
-"irreversible, and the resource will be permanently deleted."
-msgstr ""
-
-#: nodepkg/delete-page/util.ts:29
-msgid ""
-"Please confirm the deletion of the selected resource and all its child "
-"resources."
-msgstr ""
-
-#: nodepkg/delete-page/util.ts:33
-#, python-brace-format
-msgid "{} resource will be permanently deleted."
-msgid_plural "{} resources will be permanently deleted."
-msgstr[0] "La ressource {} sera définitivement supprimée."
-msgstr[1] ""
-
-#: nodepkg/delete-page/util.ts:41
-#, python-brace-format
-msgid "{} resource cannot be deleted."
-msgid_plural "{} resources cannot be deleted."
-msgstr[0] "La ressource {} ne peut pas être supprimée."
-msgstr[1] ""
-
-#: nodepkg/delete-page/util.ts:47
-#, python-brace-format
-msgid "Please confirm the permanent deletion of {} resource."
-msgid_plural "Please confirm the permanent deletion of {} resources."
-msgstr[0] "Veuillez confirmer la suppression définitive de la ressource {}."
-msgstr[1] ""
+#: nodepkg/delete-page/DeletePageModal.tsx:18
+msgid "Confirmation required"
+msgstr "Confirmation requise"
 
 #: nodepkg/description-editor/DescriptionEditorWidget.tsx:30
 msgid "Description"
@@ -364,6 +423,10 @@ msgstr "Identifiant pour l'intégration API (facultatif)"
 #: nodepkg/editor-widget/EditorWidget.tsx:30
 msgid "Parent"
 msgstr "Parent"
+
+#: nodepkg/export-modal/ExportModal.tsx:46
+msgid "Export"
+msgstr ""
 
 #: nodepkg/export-settings/ExportSettings.tsx:19
 msgid ""
@@ -404,7 +467,7 @@ msgid ""
 "user's context menu to add items here."
 msgstr ""
 
-#: nodepkg/favorite/FavoritePage.tsx:366
+#: nodepkg/favorite/FavoritePage.tsx:395
 msgid "Done"
 msgstr "Fait"
 
@@ -430,21 +493,15 @@ msgid_plural "{} resources have been moved"
 msgstr[0] "La ressource a été déplacée"
 msgstr[1] ""
 
-#: nodepkg/hook/useResourceNotify.ts:61
-msgid "Please confirm resource deletion. This action cannot be undone."
-msgstr ""
-"Veuillez confirmer la suppression de la ressource. Cette action est "
-"irréversible."
-
-#: nodepkg/page/search/FilterBar.tsx:18
+#: nodepkg/page/search/FilterBar.tsx:17
 msgid "All resource types"
 msgstr ""
 
-#: nodepkg/page/search/FilterBar.tsx:19
+#: nodepkg/page/search/FilterBar.tsx:18
 msgid "All owners"
 msgstr ""
 
-#: nodepkg/page/search/FilterBar.tsx:20
+#: nodepkg/page/search/FilterBar.tsx:19
 msgid "Root resource"
 msgstr ""
 
@@ -480,25 +537,20 @@ msgstr ""
 msgid "Duplicate key"
 msgstr ""
 
-#: nodepkg/page/search/ResourceSearchPage.tsx:18
-#: nodepkg/resource-section/main/CreateResourceModal.tsx:21
-msgid "Search"
-msgstr "Recherche"
-
-#: nodepkg/page/search/ResourceSearchPage.tsx:19
+#: nodepkg/page/search/ResourceSearchPage.tsx:20
 msgid "Filter by display name"
 msgstr ""
 
-#: nodepkg/page/search/ResourceSearchPage.tsx:20
+#: nodepkg/page/search/ResourceSearchPage.tsx:21
 msgid "Advanced filters"
 msgstr ""
 
-#: nodepkg/page/search/ResourceSearchPage.tsx:21
+#: nodepkg/page/search/ResourceSearchPage.tsx:22
 msgid "Found"
 msgstr ""
 
 #: nodepkg/page/search/ResultsTable.tsx:19
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:160
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:205
 msgid "Created"
 msgstr "Créé"
 
@@ -559,7 +611,7 @@ msgid "Update"
 msgstr "Mise à jour"
 
 #: nodepkg/resource-action-plugin.tsx:39
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:225
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:185
 msgid "Delete"
 msgstr "Effacer"
 
@@ -573,7 +625,28 @@ msgstr "Autorisations utilisateur"
 msgid "JSON view"
 msgstr "Vue JSON"
 
-#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:178
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:32
+msgid "No access to resources"
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:33
+msgid ""
+"You do not have permission to view resources here. Access may have been "
+"intentionally restricted or configured incorrectly. If you believe you should"
+" have access, please contact Web GIS administrator."
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:34
+msgid ""
+"You are not authorized. Sign in to check whether you have access to resources"
+" here, or contact Web GIS administrator for more information."
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:35
+msgid "Contact Web GIS administrator"
+msgstr ""
+
+#: nodepkg/resource-section/children/ResourceSectionChildren.tsx:223
 msgid "Volume"
 msgstr "Le volume"
 
@@ -581,43 +654,35 @@ msgstr "Le volume"
 msgid "Moving resources"
 msgstr "Déplacement des ressources"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:160
-msgid "Deleting resources"
-msgstr "Suppression des ressources"
-
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:186
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:152
 msgid "Turn off multiple selection"
 msgstr "Désactiver la sélection multiple"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:187
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:153
 msgid "Select multiple resources"
 msgstr "Sélectionner plusieurs ressources"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:197
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:163
 msgid "Hide resource volume"
 msgstr ""
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:198
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:164
 msgid "Show resource volume"
 msgstr ""
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:210
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:176
 msgid "Hide resource creation date"
 msgstr "Masquer la date de création de la ressource"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:211
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:177
 msgid "Show resource creation date"
 msgstr "Afficher la date de création de la ressource"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:231
-msgid "Not all of the selected can be deleted."
-msgstr "Tous les éléments sélectionnés ne peuvent pas être supprimés."
-
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:245
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:193
 msgid "Move"
 msgstr "Se déplacer"
 
-#: nodepkg/resource-section/children/component/MenuDropdown.tsx:264
+#: nodepkg/resource-section/children/component/MenuDropdown.tsx:212
 msgid "Export vector layers"
 msgstr "Exporter des couches vectorielles"
 
@@ -637,8 +702,8 @@ msgstr "En savoir plus"
 msgid "External access"
 msgstr "Accès externe"
 
-#: nodepkg/resource-section/main/CreateResourceButton.tsx:7
-#: nodepkg/resource-section/main/CreateResourceModal.tsx:20 view.py:198
+#: nodepkg/resource-section/main/CreateResourceButton.tsx:9
+#: nodepkg/resource-section/main/CreateResourceModal.tsx:20 view.py:195
 msgid "Create resource"
 msgstr "Créer une ressource"
 
@@ -650,15 +715,15 @@ msgstr "Tout"
 msgid "Extra"
 msgstr "Extra"
 
-#: nodepkg/resources-filter/ResourcesFilter.tsx:137
+#: nodepkg/resources-filter/ResourcesFilter.tsx:141
 msgid "Resources not found"
 msgstr "Ressources introuvables"
 
-#: nodepkg/resources-filter/ResourcesFilter.tsx:144
+#: nodepkg/resources-filter/ResourcesFilter.tsx:150
 msgid "Search resources"
 msgstr "Rechercher des ressources"
 
-#: nodepkg/resources-filter/ResourcesFilter.tsx:146
+#: nodepkg/resources-filter/ResourcesFilter.tsx:153
 msgid "Advanced search"
 msgstr ""
 
@@ -735,11 +800,11 @@ msgctxt "permission"
 msgid "Configure service"
 msgstr "Configurer le service"
 
-#: view.py:128
+#: view.py:127
 msgid "Resource search"
 msgstr ""
 
-#: view.py:210
+#: view.py:207
 msgid "Update resource"
 msgstr "Ressource de mise à jour"
 
@@ -747,7 +812,7 @@ msgstr "Ressource de mise à jour"
 msgid "Delete resource"
 msgstr "Supprimer la ressource"
 
-#: view.py:290
+#: view.py:283
 #, python-format
 msgid "Insufficient '%s' permission in scope '%s' on resource id = %d."
 msgstr ""

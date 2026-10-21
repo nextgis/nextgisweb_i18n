@@ -1,0 +1,235 @@
+#: model.py:36
+#, server
+msgid "Point clouds"
+msgstr ""
+
+#: model.py:46 nodepkg/layer-widget/EditorWidget.tsx:220
+#, jsrealm, server
+msgid "Point cloud layer"
+msgstr ""
+
+#: model.py:127
+#, server
+msgid "Point count"
+msgstr ""
+
+#: model.py:128 nodepkg/layer-widget/EditorWidget.tsx:24
+#, jsrealm, server
+msgid "Point format"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:20
+#, jsrealm
+msgid "Select a dataset"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:21
+#, jsrealm
+msgid ""
+"Cloud Optimized Point Cloud (COPC) files with point formats 6, 7, and 8 are "
+"supported."
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:22
+#, jsrealm
+msgid "Inspecting point cloud"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:23
+#, jsrealm
+msgid "Points"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:25
+#, jsrealm
+msgid "Spatial reference system"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:26
+#, jsrealm
+msgid "Coordinate system in the file"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:27
+#, jsrealm
+msgid "Heights"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:28
+#, jsrealm
+msgid ""
+"The file has no coordinate system info. Select it manually: a wrong choice "
+"will misplace the point cloud."
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:29
+#, jsrealm
+msgid "The coordinate system of the file is not registered in NextGIS Web."
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:30
+#, jsrealm
+msgid "Add to Web GIS"
+msgstr ""
+
+#: nodepkg/layer-widget/EditorWidget.tsx:31
+#, jsrealm
+msgid "Check again"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:37
+#, jsrealm
+msgid "Coloring"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:38
+#, jsrealm
+msgid "Basemap"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:39
+#, jsrealm
+msgid "Point size"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:40
+#, jsrealm
+msgid "Auto"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:41
+#, jsrealm
+msgid "Shading"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:42
+#, jsrealm
+msgid "Edge width"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:43
+#, jsrealm
+msgid "No basemap"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:44
+#, jsrealm
+msgid "Terrain"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:45
+#, jsrealm
+msgid "Offset"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:46
+#, jsrealm
+msgid "Reset offset"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:47
+#, jsrealm
+msgid "m"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:49
+#, jsrealm
+msgid "Preview is not available for point clouds in geographic coordinate systems."
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:104
+#, jsrealm
+msgid "RGB"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:105
+#, jsrealm
+msgid "Elevation"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:107
+#, jsrealm
+msgid "Classification"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:110
+#, jsrealm
+msgid "Intensity"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudPreview.tsx:113
+#, jsrealm
+msgid "Return number"
+msgstr ""
+
+#: nodepkg/resource-section/preview/PointCloudResourceSectionPreview.tsx:35
+#, jsrealm
+msgid "Preview"
+msgstr ""
+
+#: validation.py:77 validation.py:214
+#, server
+msgid "Unable to parse the point cloud coordinate system."
+msgstr ""
+
+#: validation.py:142
+#, server
+msgid ""
+"The specified coordinate system does not match the coordinate system of the "
+"point cloud file."
+msgstr ""
+
+#: validation.py:151
+#, server
+msgid "The point cloud file has no coordinate system info. Specify it manually."
+msgstr ""
+
+#: validation.py:162
+#, server
+msgid ""
+"Several matching coordinate systems are registered in NextGIS Web. Specify "
+"one of them."
+msgstr ""
+
+#: validation.py:170
+#, server
+msgid ""
+"The point cloud coordinate system could not be identified. Make sure the file"
+" has a recognized EPSG coordinate system."
+msgstr ""
+
+#: validation.py:177
+#, python-brace-format, server
+msgid ""
+"The point cloud coordinate system ({auth}) is not registered in NextGIS Web. "
+"Add it to the list of supported coordinate systems first."
+msgstr ""
+
+#: validation.py:188
+#, server
+msgid "Invalid COPC point cloud."
+msgstr ""
+
+#: validation.py:195
+#, server
+msgid "Only COPC point formats 6, 7, and 8 are supported."
+msgstr ""
+
+#: validation.py:200
+#, server
+msgid "The COPC hierarchy is empty or corrupted."
+msgstr ""
+
+#: view.py:25
+#, server
+msgid "Cloud Optimized Point Cloud"
+msgstr ""
+
+#: view.py:27
+#, server
+msgid ""
+"A Cloud Optimized Point Cloud (COPC) is a LAZ file with an internal "
+"organization that allows clients to read only the parts they need using HTTP "
+"range requests. To open it in QGIS, use Layer > Add Layer > Add Point Cloud "
+"Layer, select the HTTP(S) protocol and paste this URL."
+msgstr ""

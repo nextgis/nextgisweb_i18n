@@ -6,33 +6,33 @@ msgstr "Плочки"
 msgid "Image"
 msgstr "Изображение"
 
-#: component.py:25
+#: component.py:26
 msgid "Main web map"
 msgstr "Основна уеб карта"
 
-#: favorite.py:6 nodepkg/resource-action-plugin.tsx:17
+#: favorite.py:7 nodepkg/resource-action-plugin.tsx:17
 msgid "Display"
 msgstr "Показване"
 
-#: favorite.py:11
+#: favorite.py:12
 msgid "Fragment"
 msgstr "Област"
 
-#: model.py:46 model.py:64 nodepkg/control-panel-plugin.tsx:9
+#: model.py:48 model.py:66 nodepkg/control-panel-plugin.tsx:9
 msgid "Web map"
 msgstr "Уеб карта"
 
-#: model.py:48
+#: model.py:50
 msgctxt "permission"
 msgid "View annotations"
 msgstr "Показване на анотации"
 
-#: model.py:49
+#: model.py:51
 msgctxt "permission"
 msgid "Draw annotations"
 msgstr "Добавяне на анотации"
 
-#: model.py:50
+#: model.py:52
 msgctxt "permission"
 msgid "Manage annotations"
 msgstr "Управляване на анотации"
@@ -49,27 +49,38 @@ msgstr "Група ресурси"
 msgid "Display name"
 msgstr "Показвано име"
 
-#: nodepkg/component/SelectLegendSymbols.tsx:5
-#: nodepkg/settings-widget/SettingsWidget.tsx:37
-#: nodepkg/settings/select-options.ts:94
+#: nodepkg/component/ComputeExtent.tsx:14
+msgid "Compute extent from all added layers"
+msgstr ""
+
+#: nodepkg/component/ComputeExtent.tsx:15
+msgid "Use current map extent"
+msgstr ""
+
+#: nodepkg/component/LegendSymbolsSelect.tsx:5
+msgctxt "legend_symbols"
+msgid "Legend"
+msgstr ""
+
+#: nodepkg/component/LegendSymbolsSelect.tsx:7
+msgctxt "legend_symbols"
 msgid "Default"
-msgstr "По подразбиране"
+msgstr ""
 
-#: nodepkg/component/SelectLegendSymbols.tsx:8
-#: nodepkg/settings/select-options.ts:95
-msgid "Expand"
-msgstr "Разгърни"
+#: nodepkg/component/LegendSymbolsSelect.tsx:10
+msgctxt "legend_symbols"
+msgid "Expanded"
+msgstr ""
 
-#: nodepkg/component/SelectLegendSymbols.tsx:9
-#: nodepkg/settings/select-options.ts:96
-msgid "Collapse"
-msgstr "Сгъни"
+#: nodepkg/component/LegendSymbolsSelect.tsx:11
+msgctxt "legend_symbols"
+msgid "Collapsed"
+msgstr ""
 
-#: nodepkg/component/SelectLegendSymbols.tsx:10
-#: nodepkg/settings-widget/SettingsWidget.tsx:51
-#: nodepkg/settings/select-options.ts:97
-msgid "Disable"
-msgstr "Изключи"
+#: nodepkg/component/LegendSymbolsSelect.tsx:12
+msgctxt "legend_symbols"
+msgid "Disabled"
+msgstr ""
 
 #: nodepkg/display-tiny/DisplayTinyPage.tsx:55
 msgid "Open full map"
@@ -173,8 +184,10 @@ msgid "Resource"
 msgstr "Ресурси"
 
 #: nodepkg/items-widget/ItemsWidget.tsx:45
-msgid "Transparency"
-msgstr "Прозрачност"
+#: nodepkg/layer-opacity-slider/LayerOpacitySlider.tsx:8
+#: nodepkg/map-component/control/OpacityControl.tsx:8
+msgid "Opacity"
+msgstr "Непрозрачност"
 
 #: nodepkg/items-widget/ItemsWidget.tsx:46
 msgid "Min scale"
@@ -185,43 +198,32 @@ msgid "Max scale"
 msgstr "Макс. мащаб"
 
 #: nodepkg/items-widget/ItemsWidget.tsx:48
-#: nodepkg/panel/print/component/PrintElementsSettings.tsx:25
-#: nodepkg/settings-widget/SettingsWidget.tsx:27
-#: nodepkg/settings/SettingsForm.tsx:234
-msgid "Legend"
-msgstr "Легенда"
-
-#: nodepkg/items-widget/ItemsWidget.tsx:49
 msgid "Adapter"
 msgstr "Адаптер"
 
-#: nodepkg/items-widget/ItemsWidget.tsx:50
+#: nodepkg/items-widget/ItemsWidget.tsx:49
 msgid "Layer"
 msgstr "Слой"
 
-#: nodepkg/items-widget/ItemsWidget.tsx:51
+#: nodepkg/items-widget/ItemsWidget.tsx:50
 msgid "Group"
 msgstr "Група"
 
-#: nodepkg/items-widget/ItemsWidget.tsx:52
+#: nodepkg/items-widget/ItemsWidget.tsx:51
 msgid "Edit draw order"
 msgstr "Редът на слоевете"
 
-#: nodepkg/items-widget/ItemsWidget.tsx:53
+#: nodepkg/items-widget/ItemsWidget.tsx:52
 msgid "Customize draw order"
 msgstr "Потребителски ред на слоевете"
 
-#: nodepkg/items-widget/ItemsWidget.tsx:54
+#: nodepkg/items-widget/ItemsWidget.tsx:53
 msgid "Use current map scale"
 msgstr ""
 
-#: nodepkg/items-widget/ItemsWidget.tsx:316 nodepkg/panel/layers/plugin.tsx:15
+#: nodepkg/items-widget/ItemsWidget.tsx:314 nodepkg/panel/layers/plugin.tsx:15
 msgid "Layers"
 msgstr "Слоеве"
-
-#: nodepkg/layer-opacity-slider/LayerOpacitySlider.tsx:8
-msgid "Opacity"
-msgstr "Непрозрачност"
 
 #: nodepkg/layer/annotations/AnnotationFeature.ts:51
 msgid "Your annotation text"
@@ -259,7 +261,7 @@ msgstr "Покажи легенда"
 msgid "Hide legend"
 msgstr "Скрий легенда"
 
-#: nodepkg/map-component/URLLayer.tsx:15
+#: nodepkg/map-component/URLLayer.tsx:17
 msgid "Unable to load tile"
 msgstr "Неуспешно зареждане на заглавие"
 
@@ -370,7 +372,7 @@ msgid "Loading indicator"
 msgstr ""
 
 #: nodepkg/map-controls/map-controls.ts:125
-#: nodepkg/settings-widget/SettingsWidget.tsx:24
+#: nodepkg/settings-widget/SettingsWidget.tsx:26
 msgid "Initial extent"
 msgstr "Начален обхват"
 
@@ -379,7 +381,7 @@ msgid "Locate me"
 msgstr "Намери ме"
 
 #: nodepkg/map-controls/map-controls.ts:143
-#: nodepkg/map-controls/map-controls.ts:148 nodepkg/settings/SettingsForm.tsx:81
+#: nodepkg/map-controls/map-controls.ts:148 nodepkg/settings/SettingsForm.tsx:90
 #: option/base.py:39
 msgid "Identification"
 msgstr "Идентификация"
@@ -447,12 +449,12 @@ msgid "Other private annotations"
 msgstr "Други лични анотации"
 
 #: nodepkg/panel/annotations/plugin.tsx:17
-#: nodepkg/settings-widget/SettingsWidget.tsx:28
+#: nodepkg/settings-widget/SettingsWidget.tsx:31
 msgid "Annotations"
 msgstr "Анотации"
 
 #: nodepkg/panel/bookmarks/plugin.tsx:16
-#: nodepkg/settings-widget/SettingsWidget.tsx:30
+#: nodepkg/settings-widget/SettingsWidget.tsx:33
 msgid "Bookmarks"
 msgstr "Отметки"
 
@@ -493,7 +495,7 @@ msgstr "Копирай координатите на идентифициран�
 msgid "Edit feature"
 msgstr "Редактиране на обекта"
 
-#: nodepkg/panel/identify/IdentifyPanel.tsx:33
+#: nodepkg/panel/identify/IdentifyPanel.tsx:28
 msgid ""
 "To get feature information, click on the map with the left mouse button. Make"
 " sure that other tools are turned off."
@@ -501,11 +503,11 @@ msgstr ""
 "За получаване на информация кликнете с левия бутон на мишката. Убедете се, че"
 " другите инструменти са изключени."
 
-#: nodepkg/panel/identify/IdentifyPanel.tsx:34
+#: nodepkg/panel/identify/IdentifyPanel.tsx:29
 msgid "Retrieving object information..."
 msgstr "Получавам информация за обекта..."
 
-#: nodepkg/panel/identify/IdentifyPanel.tsx:35
+#: nodepkg/panel/identify/IdentifyPanel.tsx:30
 msgid "No objects were found at the click location."
 msgstr "Няма открити обекти в избраното място."
 
@@ -525,9 +527,9 @@ msgstr "Атрибути"
 msgid "Geometry"
 msgstr "Геометрия"
 
-#: nodepkg/panel/identify/component/FeatureSelector.tsx:54
-msgid "Zoom to feature"
-msgstr "Приближи се до обекта"
+#: nodepkg/panel/identify/component/FeatureSelector.tsx:51
+msgid "Zoom to identification result"
+msgstr ""
 
 #: nodepkg/panel/identify/component/RasterInfoSection.tsx:27
 msgid "Raster"
@@ -537,7 +539,7 @@ msgstr "Растер"
 msgid "N/A"
 msgstr "недостъпно"
 
-#: nodepkg/panel/identify/plugin.tsx:17 nodepkg/store/Identify.ts:42
+#: nodepkg/panel/identify/plugin.tsx:17 nodepkg/store/Identify.ts:47
 msgid "Identify"
 msgstr "Идентификация"
 
@@ -571,6 +573,7 @@ msgid "Add"
 msgstr ""
 
 #: nodepkg/panel/layers/useAddItem.tsx:116
+#: nodepkg/plugin/layer-editor/modes/component/CoordInput.tsx:175
 #: nodepkg/ui/annotation-dialog/AnnotationsModal.tsx:185
 #: nodepkg/ui/annotation-dialog/AnnotationsModal.tsx:192
 #: nodepkg/ui/finish-editing-dialog/FinishEditingDialog.tsx:59
@@ -598,12 +601,16 @@ msgstr "Мащаб"
 msgid "Copy link to the print map"
 msgstr "Копирай връзка към карта за печатане"
 
+#: nodepkg/panel/print/component/PrintElementsSettings.tsx:25
+msgid "Legend"
+msgstr "Легенда"
+
 #: nodepkg/panel/print/component/PrintElementsSettings.tsx:36
 msgid "Number of legend columns"
 msgstr "Брой колони в легендата"
 
 #: nodepkg/panel/print/component/PrintElementsSettings.tsx:46
-#: nodepkg/settings-widget/SettingsWidget.tsx:26
+#: nodepkg/settings-widget/SettingsWidget.tsx:30
 msgid "Title"
 msgstr "Заглавие"
 
@@ -675,21 +682,90 @@ msgstr "PDF"
 msgid "Print map"
 msgstr "Принтирай картата"
 
-#: nodepkg/panel/search/SearchPanel.tsx:358
+#: nodepkg/panel/search/SearchPanel.tsx:54
 msgid "Enter at least 2 characters"
 msgstr "Въведете най-малко 2 символа"
 
-#: nodepkg/panel/search/SearchPanel.tsx:455
+#: nodepkg/panel/search/SearchPanel.tsx:206
 msgid "Not found"
 msgstr "Не е открито"
 
-#: nodepkg/panel/search/SearchPanel.tsx:459
+#: nodepkg/panel/search/SearchPanel.tsx:210
 msgid "Refine search criterion. Displayed first 100 search results."
 msgstr "Уточнете условията на търсене. Показани са първите 100 резултата."
+
+#: nodepkg/panel/search/component/SearchResultPopover.tsx:14
+msgid "Matched fields"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchResultPopover.tsx:15
+msgid "Failed to load matched fields"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchResultsTree.tsx:97
+msgid "Identify object"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:28
+msgid "Search settings"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:29
+msgid "Search in layers"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:30
+msgid "In visible"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:31
+msgid "In all"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:32
+msgid "In selected"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:33
+msgid "Select layer"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:34
+msgid "Search sources"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:35
+msgid "Search by address"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:36
+msgid "Search by coordinates"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:37
+msgid "Navigation mode"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:38
+msgid "Zoom"
+msgstr ""
+
+#: nodepkg/panel/search/component/SearchSettingsPopover.tsx:39
+msgid "Pan"
+msgstr ""
 
 #: nodepkg/panel/search/plugin.tsx:16
 msgid "Search"
 msgstr "Търсене"
+
+#: nodepkg/panel/search/util/parseCoordinatesInput.ts:35
+msgid "Coordinates"
+msgstr ""
+
+#: nodepkg/panel/search/util/searchByNominatim.ts:79
+#: nodepkg/panel/search/util/searchByYandex.ts:104
+msgid "Places"
+msgstr ""
 
 #: nodepkg/panel/share/SharePanel.tsx:44
 msgid ""
@@ -814,19 +890,27 @@ msgstr "Завърши редактиране"
 msgid "Edit on map"
 msgstr ""
 
-#: nodepkg/plugin/layer-editor/SnapToggle.tsx:30
-msgid "Disable snapping"
-msgstr "Изключи прилепване"
+#: nodepkg/plugin/layer-editor/SnapToggle.tsx:14
+msgid "Snapping"
+msgstr ""
 
-#: nodepkg/plugin/layer-editor/SnapToggle.tsx:30
-msgid "Enable snapping"
-msgstr "Включи прилепване"
+#: nodepkg/plugin/layer-editor/SnapToggle.tsx:15
+msgid "To vertices"
+msgstr ""
 
-#: nodepkg/plugin/layer-editor/ToolEditor.tsx:189
+#: nodepkg/plugin/layer-editor/SnapToggle.tsx:16
+msgid "To edges"
+msgstr ""
+
+#: nodepkg/plugin/layer-editor/SnapToggle.tsx:17
+msgid "To intersections"
+msgstr ""
+
+#: nodepkg/plugin/layer-editor/ToolEditor.tsx:194
 msgid "Stop editing layer: {layer}"
 msgstr "Завърши редактиране на слоя: {layer}"
 
-#: nodepkg/plugin/layer-editor/modes/AttributeMode.tsx:129
+#: nodepkg/plugin/layer-editor/modes/AttributeMode.tsx:130
 msgid "Edit attributes"
 msgstr "Редактирай атрибути"
 
@@ -839,10 +923,15 @@ msgstr ""
 msgid "Delete"
 msgstr "Изтрий"
 
-#: nodepkg/plugin/layer-editor/modes/DrawMode.tsx:117
+#: nodepkg/plugin/layer-editor/modes/DrawMode.tsx:120
+#: nodepkg/plugin/layer-editor/modes/DrawMode.tsx:123
 #: nodepkg/ui/annotation-dialog/AnnotationsModal.tsx:194
 msgid "Create"
 msgstr "Създаване"
+
+#: nodepkg/plugin/layer-editor/modes/DrawMode.tsx:121
+msgid "Freehand drawing: hold Shift and drag"
+msgstr ""
 
 #: nodepkg/plugin/layer-editor/modes/HoleMode.tsx:26
 msgid "Click inside a polygon to start cutting a hole"
@@ -852,13 +941,35 @@ msgstr "Кликнете във вътрешната част на полиго�
 msgid "Cut hole"
 msgstr "Изрежи кръг"
 
-#: nodepkg/plugin/layer-editor/modes/ModifyMode.tsx:53
+#: nodepkg/plugin/layer-editor/modes/ModifyMode.tsx:64
+#: nodepkg/plugin/layer-editor/modes/ModifyMode.tsx:68
 msgid "Modify"
 msgstr "Промени"
+
+#: nodepkg/plugin/layer-editor/modes/ModifyMode.tsx:65
+msgid "Add: click an edge and drag"
+msgstr ""
+
+#: nodepkg/plugin/layer-editor/modes/ModifyMode.tsx:66
+msgid "Delete: Shift + click a vertex"
+msgstr ""
 
 #: nodepkg/plugin/layer-editor/modes/MoveMode.tsx:87
 msgid "Move"
 msgstr "Премести"
+
+#: nodepkg/plugin/layer-editor/modes/component/CoordInput.tsx:178
+msgid "OK"
+msgstr ""
+
+#: nodepkg/plugin/layer-editor/modes/component/CoordInput.tsx:185
+#: nodepkg/plugin/layer-editor/modes/component/CoordInput.tsx:187
+msgid "Enter coordinates"
+msgstr ""
+
+#: nodepkg/plugin/layer-export/LayerExportPlugin.tsx:45
+msgid "Export"
+msgstr ""
 
 #: nodepkg/plugin/layer-properties/LayerPropertiesModal.tsx:18
 msgid "Layer properties"
@@ -904,7 +1015,7 @@ msgstr ""
 "За да се зареди предварителен преглед, върнете се към страницата на картата и"
 " натиснете \"Предварителен преглед\"."
 
-#: nodepkg/resource-action-plugin.tsx:44 view.py:101
+#: nodepkg/resource-action-plugin.tsx:44 view.py:102
 msgid "Clone web map"
 msgstr "Клонирай уеб карта"
 
@@ -913,144 +1024,145 @@ msgid "Auto"
 msgstr "Автоматично"
 
 #: nodepkg/settings-widget/SettingsWidget.tsx:25
+msgid "Default"
+msgstr "По подразбиране"
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:27
+msgid "Web map will start at this extent"
+msgstr "Картата се зарежда с този обхват"
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:28
 msgid "Constraining extent"
 msgstr "Ограничителен обхват"
 
 #: nodepkg/settings-widget/SettingsWidget.tsx:29
-msgid "Select mode"
-msgstr "Избери режим"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:31
-msgid "Select resource"
-msgstr "Изберете ресурс"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:32
-#: nodepkg/settings/SettingsForm.tsx:152
-msgid "Measurement SRS"
-msgstr "КС за измерване"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:33
-msgid "Layers editing"
-msgstr "Редактиране не слоеве"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:34
-msgid "Additional options"
-msgstr "Допълнително"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:35
-msgid "Configure"
-msgstr "Конфигуриране"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:40
-msgid "Web map will start at this extent"
-msgstr "Картата се зарежда с този обхват"
-
-#: nodepkg/settings-widget/SettingsWidget.tsx:41
 msgid "Web map will not allow to move outside of this extent"
 msgstr "Картата се показва само в този обхват"
 
-#: nodepkg/settings-widget/SettingsWidget.tsx:45
-msgid "Hide by default"
-msgstr "Скрити по подразбиране"
+#: nodepkg/settings-widget/SettingsWidget.tsx:32
+msgctxt "annotations"
+msgid "Disabled"
+msgstr ""
 
-#: nodepkg/settings-widget/SettingsWidget.tsx:46
-msgid "Show without messages"
-msgstr "Показвани без съобщения"
+#: nodepkg/settings-widget/SettingsWidget.tsx:34
+msgid "Select resource"
+msgstr "Изберете ресурс"
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:35
+#: nodepkg/settings/SettingsForm.tsx:161
+msgid "Measurement SRS"
+msgstr "КС за измерване"
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:36
+msgid "Editing on map"
+msgstr ""
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:37
+msgid "Additional options"
+msgstr "Допълнително"
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:38
+msgid "Configure"
+msgstr "Конфигуриране"
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:41
+msgctxt "annotations"
+msgid "Messages and markers"
+msgstr ""
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:42
+msgctxt "annotations"
+msgid "Markers without messages"
+msgstr ""
+
+#: nodepkg/settings-widget/SettingsWidget.tsx:43
+msgctxt "annotations"
+msgid "Hidden by default"
+msgstr ""
 
 #: nodepkg/settings-widget/SettingsWidget.tsx:47
-msgid "Show with messages"
-msgstr "Показвани със съобщения"
+msgctxt "editing"
+msgid "Enabled"
+msgstr ""
 
-#: nodepkg/settings-widget/SettingsWidget.tsx:52
-#: nodepkg/settings/SettingsForm.tsx:171
-msgid "Enable"
-msgstr "Включи"
+#: nodepkg/settings-widget/SettingsWidget.tsx:48
+msgctxt "editing"
+msgid "Disabled"
+msgstr ""
 
-#: nodepkg/settings-widget/SettingsWidget.tsx:197
+#: nodepkg/settings-widget/SettingsWidget.tsx:193
 msgid "Settings"
 msgstr "Настройки"
-
-#: nodepkg/settings-widget/component/ComputeWebmapExtent.tsx:24
-msgid "Compute extent from all added layers"
-msgstr ""
-
-#: nodepkg/settings-widget/component/ComputeWebmapExtent.tsx:25
-msgid "Use current map extent"
-msgstr ""
 
 #: nodepkg/settings/Settings.tsx:63
 msgid "Settings saved"
 msgstr "Настройките са запазени"
 
-#: nodepkg/settings/SettingsForm.tsx:66
-msgid "General"
-msgstr "Общи"
-
-#: nodepkg/settings/SettingsForm.tsx:75
+#: nodepkg/settings/SettingsForm.tsx:74
 msgid "Hide navigation menu for guest"
 msgstr "Скрий навигационно меню за гости"
 
-#: nodepkg/settings/SettingsForm.tsx:94
+#: nodepkg/settings/SettingsForm.tsx:103
 msgid "Show feature attributes"
 msgstr "Покажи атрибутите на обекта"
 
-#: nodepkg/settings/SettingsForm.tsx:108
+#: nodepkg/settings/SettingsForm.tsx:117
 msgid "Show geometry info"
 msgstr "Показване на информация за геометрия"
 
-#: nodepkg/settings/SettingsForm.tsx:118
+#: nodepkg/settings/SettingsForm.tsx:127
 msgid "Radius, px"
 msgstr "Радиус, px"
 
-#: nodepkg/settings/SettingsForm.tsx:130
+#: nodepkg/settings/SettingsForm.tsx:139
 msgid "Measurement"
 msgstr "Измерения"
 
-#: nodepkg/settings/SettingsForm.tsx:134
+#: nodepkg/settings/SettingsForm.tsx:143
 msgid "Length units"
 msgstr "Измервателна единица"
 
-#: nodepkg/settings/SettingsForm.tsx:139
+#: nodepkg/settings/SettingsForm.tsx:148
 msgid "Area units"
 msgstr "Единици за площ"
 
-#: nodepkg/settings/SettingsForm.tsx:144
+#: nodepkg/settings/SettingsForm.tsx:153
 msgid "Degree format"
 msgstr "Формат на градуси"
 
-#: nodepkg/settings/SettingsForm.tsx:158
+#: nodepkg/settings/SettingsForm.tsx:167
 msgid "Address search"
 msgstr "Търсене на адрес"
 
-#: nodepkg/settings/SettingsForm.tsx:185
+#: nodepkg/settings/SettingsForm.tsx:180
+msgid "Enable"
+msgstr "Включи"
+
+#: nodepkg/settings/SettingsForm.tsx:194
 msgid "Limit by web map initial extent"
 msgstr "Ограничи с началния обхват на картата"
 
-#: nodepkg/settings/SettingsForm.tsx:193
+#: nodepkg/settings/SettingsForm.tsx:202
 msgid "Provider"
 msgstr "Доставчик"
 
-#: nodepkg/settings/SettingsForm.tsx:204
+#: nodepkg/settings/SettingsForm.tsx:213
 msgid "Limit search results to countries"
 msgstr "Ограничи резултати на търсенето с държави"
 
-#: nodepkg/settings/SettingsForm.tsx:212
+#: nodepkg/settings/SettingsForm.tsx:221
 msgid "Invalid countries. For example ru or gb,de"
 msgstr "Невалидни значения. Например: ru или gb,de"
 
-#: nodepkg/settings/SettingsForm.tsx:223
+#: nodepkg/settings/SettingsForm.tsx:232
 msgid "Yandex.Maps API Geocoder Key"
 msgstr "Ключ за Yandex.Maps API Геокодер"
 
-#: nodepkg/settings/SettingsForm.tsx:225
+#: nodepkg/settings/SettingsForm.tsx:234
 msgid "API key is required"
 msgstr ""
 
-#: nodepkg/settings/SettingsForm.tsx:245
-msgid "Visibility"
-msgstr "Видимост"
-
-#: nodepkg/settings/SettingsForm.tsx:266
+#: nodepkg/settings/SettingsForm.tsx:254
 #: nodepkg/ui/annotation-dialog/AnnotationsModal.tsx:187
 #: nodepkg/ui/finish-editing-dialog/FinishEditingDialog.tsx:62
 msgid "Save"
@@ -1197,7 +1309,7 @@ msgstr "акра"
 msgid "Go to"
 msgstr "Премини към"
 
-#: nodepkg/webmap-feature-grid-tab/WebMapFeatureGridTab.tsx:154
+#: nodepkg/webmap-feature-grid-tab/WebMapFeatureGridTab.tsx:155
 msgid "Selected feature has no geometry"
 msgstr "Избраният обект няма геометрия"
 
@@ -1209,15 +1321,15 @@ msgstr "Зареждане"
 msgid "Zoom to filtered features"
 msgstr "Приближи към филтрираните обекти"
 
-#: option/__init__.py:14
+#: option/__init__.py:22
 msgid "Feature attributes"
 msgstr "Атрибутите на обектите"
 
-#: option/__init__.py:24
+#: option/__init__.py:32
 msgid "Geometry info"
 msgstr "Информаця за геометриите"
 
-#: option/__init__.py:34
+#: option/__init__.py:42
 msgid "Request multiplexing"
 msgstr ""
 
@@ -1237,10 +1349,10 @@ msgstr "Вграждане на уеб карта не е разрешено з�
 msgid "View the map on %s"
 msgstr "Преглед на картата в %s"
 
-#: view.py:113
+#: view.py:114
 msgid "Embedded webmap preview"
 msgstr "Преглед на вградена уеб карта"
 
-#: view.py:124
+#: view.py:125
 msgid "Web map settings"
 msgstr "Настройки на уеб картата"

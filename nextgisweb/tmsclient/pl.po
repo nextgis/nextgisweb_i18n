@@ -1,21 +1,33 @@
-#: model.py:47 nodepkg/tmsclient-connection/TmsClientConnectionWidget.tsx:115
+#: api.py:58 tile_fetcher.py:101
+msgid "The remote server returned an unexpected HTTP status code ({})."
+msgstr ""
+
+#: api.py:66 tile_fetcher.py:92
+msgid "Unable to get a response from the remote server."
+msgstr "Nie można uzyskać odpowiedzi od zdalnego serwera."
+
+#: api.py:74
+msgid "Failed to parse the JSON response from the remote server."
+msgstr ""
+
+#: model.py:49 nodepkg/tmsclient-connection/TmsClientConnectionWidget.tsx:115
 #: nodepkg/tmsclient-layer/TmsClientLayerWidget.tsx:113
 msgid "TMS connection"
 msgstr "Połączenie TMS"
 
-#: model.py:109
+#: model.py:113
 msgid "API key required."
 msgstr "Wymagany klucz API."
 
-#: model.py:151
+#: model.py:157
 msgid "Zoom is out of range."
 msgstr "Poziom powiększenia jest poza zakresem."
 
-#: model.py:159 nodepkg/tmsclient-layer/TmsClientLayerWidget.tsx:195
+#: model.py:165 nodepkg/tmsclient-layer/TmsClientLayerWidget.tsx:195
 msgid "TMS layer"
 msgstr "Warstwa TMS"
 
-#: model.py:304
+#: model.py:309
 msgid "Layer name required."
 msgstr "Wymagana nazwa warstwy."
 
@@ -84,14 +96,6 @@ msgstr "Rozmiar kafelka"
 msgid "Extent"
 msgstr "Zasięg"
 
-#: tile_fetcher.py:36
+#: tile_fetcher.py:37
 msgid "The remote server did not respond in time."
 msgstr "Zdalny serwer nie odpowiedział na czas."
-
-#: tile_fetcher.py:86
-msgid "Unable to get a response from the remote server."
-msgstr "Nie można uzyskać odpowiedzi od zdalnego serwera."
-
-#: tile_fetcher.py:96
-msgid "An unexpected HTTP status code was received from the remote server."
-msgstr "Otrzymano nieoczekiwany kod statusu HTTP od zdalnego serwera."

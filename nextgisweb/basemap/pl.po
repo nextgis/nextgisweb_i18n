@@ -1,54 +1,78 @@
-#: model.py:26 nodepkg/layer-widget/LayerWidget.tsx:208
+#: model.py:35 nodepkg/layer-widget/LayerWidget.tsx:208
 msgid "Basemap"
 msgstr "Mapa podkładowa"
 
-#: nodepkg/layer-widget/LayerWidget.tsx:18
+#: nodepkg/layer-widget/GeoservicesBanner.tsx:7
+msgid "Want to use NextGIS basemaps? Get an API key and URL at {}."
+msgstr ""
+
+#: nodepkg/layer-widget/LayerWidget.tsx:20
 msgid "Pick from QMS"
 msgstr "Wybierz z QMS"
 
-#: nodepkg/layer-widget/LayerWidget.tsx:19
+#: nodepkg/layer-widget/LayerWidget.tsx:21
 msgid "Search for geoservices provided by "
 msgstr "Wyszukaj usługi geoprzestrzenne dostarczane przez "
 
-#: nodepkg/layer-widget/LayerWidget.tsx:20
+#: nodepkg/layer-widget/LayerWidget.tsx:22
 msgid "You can search by name or ID"
 msgstr "Możesz wyszukiwać po nazwie lub ID"
 
-#: nodepkg/layer-widget/LayerWidget.tsx:21
+#: nodepkg/layer-widget/LayerWidget.tsx:23
 msgid "If a service from QMS is selected, this field cannot be edited."
 msgstr "Jeśli wybrano usługę z QMS, to pole nie może być edytowane."
 
-#: nodepkg/layer-widget/LayerWidget.tsx:22
+#: nodepkg/layer-widget/LayerWidget.tsx:24
 msgid ""
 "Above this zoom level, no new tiles are fetched but tiles from the nearest "
 "allowed zoom are displayed and upscaled."
 msgstr ""
 
-#: nodepkg/layer-widget/LayerWidget.tsx:23
+#: nodepkg/layer-widget/LayerWidget.tsx:25
 msgid "Below this zoom level, the layer is hidden and no new tiles are fetched."
+msgstr ""
+
+#: nodepkg/layer-widget/LayerWidget.tsx:85
+msgid "Type"
+msgstr ""
+
+#: nodepkg/layer-widget/LayerWidget.tsx:93
+msgid "TMS"
+msgstr ""
+
+#: nodepkg/layer-widget/LayerWidget.tsx:94
+msgid "Vector tiles"
+msgstr ""
+
+#: nodepkg/layer-widget/LayerWidget.tsx:105
+msgid "Style URL"
 msgstr ""
 
 #: nodepkg/layer-widget/LayerWidget.tsx:106
 msgid "URL"
 msgstr "URL"
 
-#: nodepkg/layer-widget/LayerWidget.tsx:113
+#: nodepkg/layer-widget/LayerWidget.tsx:114
 msgid "Copyright text"
 msgstr "Tekst praw autorskich"
 
-#: nodepkg/layer-widget/LayerWidget.tsx:121
+#: nodepkg/layer-widget/LayerWidget.tsx:122
 msgid "Copyright URL"
 msgstr "Adres URL praw autorskich"
 
-#: nodepkg/layer-widget/LayerWidget.tsx:128
+#: nodepkg/layer-widget/LayerWidget.tsx:131
 msgid "Min zoom level"
 msgstr ""
 
-#: nodepkg/layer-widget/LayerWidget.tsx:140
+#: nodepkg/layer-widget/LayerWidget.tsx:143
 msgid "Max zoom level"
 msgstr ""
 
-#: nodepkg/plugin/base-map/BasemapLayers.tsx:118
+#: nodepkg/layer-widget/LayerWidget.tsx:155
+msgid "EPSG"
+msgstr ""
+
+#: nodepkg/plugin/base-map/BasemapLayers.tsx:48
 msgid "No basemap"
 msgstr "Brak mapy bazowej"
 

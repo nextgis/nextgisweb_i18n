@@ -1,5 +1,4 @@
-#: api.py:38
-#, python-brace-format
+#: api.py:80
 msgid ""
 "The original QML was requested but the style has '{}' format. Use other "
 "values of the 'original' parameter."
@@ -7,28 +6,27 @@ msgstr ""
 "Има заявка за изходен QML, но стилът има формат '{}'. Използвайте други "
 "значения за параметъра 'original'."
 
-#: model.py:245
+#: model.py:261
 msgid "QGIS raster style"
 msgstr "Растерен стил на QGIS"
 
-#: model.py:300
-#, python-brace-format
+#: model.py:328
 msgid "Band {}"
 msgstr "Канал {}"
 
-#: model.py:346
+#: model.py:374
 msgid "QGIS vector style"
 msgstr "Векторен стил QGIS"
 
-#: model.py:555 model.py:572 model.py:607
+#: model.py:591 model.py:608 model.py:643
 msgid "Style format mismatch."
 msgstr "Форматът на стила не съвпада."
 
-#: model.py:605 model.py:770
+#: model.py:641 model.py:828
 msgid "Style file is not valid."
 msgstr "Файлът на стила е невалиден."
 
-#: model.py:768
+#: model.py:826
 msgid "Layer type mismatch."
 msgstr "Тип слой не съответства."
 
@@ -36,40 +34,44 @@ msgstr "Тип слой не съответства."
 msgid "Source"
 msgstr "Източник"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:26
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:26
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:18
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:18
 msgid "Style from file"
 msgstr "Стил от файл"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:27
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:27
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:19
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:19
 msgid "User-defined style"
 msgstr "Потребителски стил"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:28
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:28
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:20
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:20
 msgid "Default style"
 msgstr "Стандартен стил"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:29
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:29
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:21
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:21
 msgid "Copy from resource"
 msgstr "Копиране от ресурс"
 
 #: nodepkg/raster-editor-widget/EditorWidget.tsx:68
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:68 view.py:66
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:64
 msgid "QGIS style"
 msgstr "Стил на QGIS"
 
 #: nodepkg/raster-editor-widget/component/FileModeComponent.tsx:10
-#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:11
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:18
 msgid "Select a style"
 msgstr "Изберете стил"
 
 #: nodepkg/raster-editor-widget/component/FileModeComponent.tsx:11
-#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:12
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:19
 msgid "QML or SLD formats are supported."
 msgstr "Поддържат се QML или SLD формат"
+
+#: nodepkg/resource-action-plugin.tsx:11
+msgid "QML file"
+msgstr "QML файл"
 
 #: nodepkg/resource-section/default-style/QgisResourceSectionDefaultStyle.tsx:15
 msgid "Create default QGIS style"
@@ -83,10 +85,23 @@ msgstr ""
 "Слоят е създаден. За да го добавите на уеб карта, трябва първо да създадете "
 "стил. Можете да създадете стил по подразбиране като натиснете бутона."
 
-#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:13
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:20
 msgid "SVG marker library"
 msgstr "Библиотека на SVG-маркери"
 
-#: view.py:69
-msgid "QML file"
-msgstr "QML файл"
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:21
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:14
+msgid "Generate with AI"
+msgstr ""
+
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:15
+msgid "Describe the style in plain language..."
+msgstr ""
+
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:16
+msgid "Generate"
+msgstr ""
+
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:17
+msgid "Cancel"
+msgstr ""

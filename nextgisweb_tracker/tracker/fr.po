@@ -1,31 +1,46 @@
-#: api/device_types.py:26
-msgid "NextGIS Tracker Hub is unavailable. Try later, please."
-msgstr "NextGIS Tracker Hub n'est pas disponible. Essayez plus tard, s'il vous plaît."
-
-#: api/tracks.py:230 nodepkg/reports/report-type/StopsReport.tsx:68
+#: api/tracks.py:251 nodepkg/reports/report-type/StopsReport.tsx:68
 #: nodepkg/webmap/StopsLayer.ts:23
 msgid "Duration"
 msgstr "Durée"
 
-#: component.py:15 nodepkg/control-panel-plugin.tsx:11
-#: nodepkg/reports/Reports.tsx:302 nodepkg/trackers-panel/plugin.tsx:15
-#: plugin.py:29
-msgid "Trackers"
-msgstr "Traqueurs"
+#: hub.py:51 hub.py:78
+msgid "Device is not registered on NextGIS Tracker System. Try later, please."
+msgstr ""
+"L'appareil n'est pas enregistré sur NextGIS Tracker System. Essayez plus "
+"tard, s'il vous plaît."
 
-#: model.py:22
+#: hub.py:56
+msgid ""
+"A tracker with this unique identifier is already registered in the Tracking "
+"system."
+msgstr ""
+"Un tracker avec cet identifiant unique est déjà enregistré dans le système de"
+" suivi."
+
+#: hub.py:61 hub.py:81
+msgid "NextGIS Tracker System is unavailable. Try later, please."
+msgstr ""
+"Le système NextGIS Tracker n'est pas disponible. Essayez plus tard, s'il vous"
+" plaît."
+
+#: model.py:24
 msgid "Trackers group"
 msgstr "Groupe de traqueurs"
 
-#: model.py:34
+#: model.py:36
 msgid "Tracker"
 msgstr "Traqueur"
 
-#: model.py:52
+#: model.py:54
 msgid "Tracker UID is not unique"
 msgstr "L'UID du tracker n'est pas unique"
 
-#: model.py:78
+#: model.py:78 nodepkg/control-panel-plugin.tsx:11 nodepkg/reports/Reports.tsx:302
+#: nodepkg/trackers-panel/plugin.tsx:15 plugin.py:29
+msgid "Trackers"
+msgstr "Traqueurs"
+
+#: model.py:112
 msgid ""
 "The '{}' attribute is immutable and cannot be changed once the tracker is "
 "created."
@@ -363,30 +378,10 @@ msgstr "Satellites"
 msgid "HDOP"
 msgstr ""
 
-#: pyramid_tracker/register.py:24 pyramid_tracker/register.py:55
-msgid "Device is not registered on NextGIS Tracker System. Try later, please."
-msgstr ""
-"L'appareil n'est pas enregistré sur NextGIS Tracker System. Essayez plus "
-"tard, s'il vous plaît."
-
-#: pyramid_tracker/register.py:31
-msgid ""
-"A tracker with this unique identifier is already registered in the Tracking "
-"system."
-msgstr ""
-"Un tracker avec cet identifiant unique est déjà enregistré dans le système de"
-" suivi."
-
-#: pyramid_tracker/register.py:35 pyramid_tracker/register.py:58
-msgid "NextGIS Tracker System is unavailable. Try later, please."
-msgstr ""
-"Le système NextGIS Tracker n'est pas disponible. Essayez plus tard, s'il vous"
-" plaît."
-
-#: view/__init__.py:21
-msgid "Trackers settings"
-msgstr "Paramètres des traqueurs"
-
-#: view/reports.py:20
+#: view.py:28
 msgid "Trackers reports"
 msgstr "Rapports de suivi"
+
+#: view.py:401
+msgid "Trackers settings"
+msgstr "Paramètres des traqueurs"

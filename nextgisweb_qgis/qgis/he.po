@@ -1,5 +1,4 @@
-#: api.py:39
-#, python-brace-format, server
+#: api.py:80
 msgid ""
 "The original QML was requested but the style has '{}' format. Use other "
 "values of the 'original' parameter."
@@ -7,95 +6,78 @@ msgstr ""
 "התבקשה קובץ ה-QML המקורי, אך הסגנון הוא בפורמט '{}'. יש להשתמש בערכים אחרים "
 "של הפרמטר 'original'."
 
-#: model.py:250
-#, server
+#: model.py:261
 msgid "QGIS raster style"
 msgstr "סגנון רסטר של QGIS"
 
-#: model.py:312
-#, python-brace-format, server
+#: model.py:328
 msgid "Band {}"
 msgstr "להקה {}"
 
-#: model.py:358
-#, server
+#: model.py:374
 msgid "QGIS vector style"
 msgstr "סגנון וקטור של QGIS"
 
-#: model.py:576 model.py:593 model.py:628
-#, server
+#: model.py:591 model.py:608 model.py:643
 msgid "Style format mismatch."
 msgstr "אי התאמה בפורמט הסגנון."
 
-#: model.py:626 model.py:795
-#, server
+#: model.py:641 model.py:828
 msgid "Style file is not valid."
 msgstr "קובץ הסגנון אינו חוקי."
 
-#: model.py:793
-#, server
+#: model.py:826
 msgid "Layer type mismatch."
 msgstr "אי התאמה בסוג השכבה."
 
 #: nodepkg/CopyFromComponent.tsx:8
-#, jsrealm
 msgid "Source"
 msgstr "מָקוֹר"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:26
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:26
-#, jsrealm
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:18
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:18
 msgid "Style from file"
 msgstr "סגנון מקובץ"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:27
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:27
-#, jsrealm
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:19
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:19
 msgid "User-defined style"
 msgstr "סגנון מוגדר על ידי המשתמש"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:28
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:28
-#, jsrealm
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:20
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:20
 msgid "Default style"
 msgstr "סגנון ברירת מחדל"
 
-#: nodepkg/raster-editor-widget/EditorWidget.tsx:29
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:29
-#, jsrealm
+#: nodepkg/raster-editor-widget/EditorWidget.tsx:21
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:21
 msgid "Copy from resource"
 msgstr "העתק ממשאב"
 
 #: nodepkg/raster-editor-widget/EditorWidget.tsx:68
-#: nodepkg/vector-editor-widget/EditorWidget.tsx:63
-#, jsrealm
+#: nodepkg/vector-editor-widget/EditorWidget.tsx:64
 msgid "QGIS style"
 msgstr "סגנון QGIS"
 
 #: nodepkg/raster-editor-widget/component/FileModeComponent.tsx:10
-#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:14
-#, jsrealm
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:18
 msgid "Select a style"
 msgstr "בחר סגנון"
 
 #: nodepkg/raster-editor-widget/component/FileModeComponent.tsx:11
-#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:15
-#, jsrealm
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:19
 msgid "QML or SLD formats are supported."
 msgstr "נתמכים פורמטים של QML או SLD."
 
 #: nodepkg/resource-action-plugin.tsx:11
-#, jsrealm
 msgid "QML file"
 msgstr "קובץ QML"
 
 #: nodepkg/resource-section/default-style/QgisResourceSectionDefaultStyle.tsx:15
-#, jsrealm
 msgid "Create default QGIS style"
 msgstr "צור סגנון ברירת מחדל של QGIS"
 
 #: nodepkg/resource-section/default-style/QgisResourceSectionDefaultStyle.tsx:16
-#, jsrealm
 msgid ""
 "Layer created. A style is required to add the layer to a web map. You can "
 "generate a default QGIS style resource using the button."
@@ -103,7 +85,23 @@ msgstr ""
 "שכבה נוצרה. נדרש סגנון כדי להוסיף את השכבה למפת אינטרנט. ניתן ליצור משאב "
 "סגנון ברירת מחדל של QGIS באמצעות הכפתור."
 
-#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:16
-#, jsrealm
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:20
 msgid "SVG marker library"
 msgstr "ספריית סמני SVG"
+
+#: nodepkg/vector-editor-widget/component/FileModeComponent.tsx:21
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:14
+msgid "Generate with AI"
+msgstr ""
+
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:15
+msgid "Describe the style in plain language..."
+msgstr ""
+
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:16
+msgid "Generate"
+msgstr ""
+
+#: nodepkg/vector-editor-widget/component/GenerateWithAiModal.tsx:17
+msgid "Cancel"
+msgstr ""

@@ -20,10 +20,6 @@ msgstr ""
 msgid "File '{}' isn't found in the archive."
 msgstr ""
 
-#: component.py:14
-msgid "Feature attachments"
-msgstr ""
-
 #: exception.py:7
 msgid "Attachment not found"
 msgstr "Anexo não encontrado"
@@ -36,9 +32,13 @@ msgstr "Anexo com id =%d não foi encontrado no recurso com id =%d."
 msgid "The attachment may have been deleted or an error in the address."
 msgstr "O anexo pode ter sido apagado ou um erro no endereço."
 
+#: model.py:260
+msgid "Feature attachments"
+msgstr ""
+
 #: nodepkg/attachment-bundle/ol-control/plugin.ts:16
 #: nodepkg/attachment-bundle/ol-control/plugin.ts:18
-#: nodepkg/attachment-editor/plugin.ts:12
+#: nodepkg/attachment-editor/plugin.ts:15
 #: nodepkg/attachment-table-view/AttachmentTableView.tsx:23
 msgid "Attachments"
 msgstr "Anexos"
@@ -67,22 +67,26 @@ msgstr ""
 msgid "Download all attachments"
 msgstr ""
 
-#: nodepkg/attachment-editor/AttachmentEditor.tsx:138
+#: nodepkg/attachment-editor/AttachmentEditor.tsx:144
 #: nodepkg/attachment-table/AttachmentTable.tsx:41
 msgid "File name"
 msgstr "Nome do ficheiro"
 
-#: nodepkg/attachment-editor/AttachmentEditor.tsx:144
+#: nodepkg/attachment-editor/AttachmentEditor.tsx:150
 #: nodepkg/attachment-table/AttachmentTable.tsx:59
 msgid "Size"
 msgstr "Tamanho"
 
-#: nodepkg/attachment-editor/AttachmentEditor.tsx:150
+#: nodepkg/attachment-editor/AttachmentEditor.tsx:156
 #: nodepkg/attachment-table/AttachmentTable.tsx:74
 msgid "Description"
 msgstr "Descrição"
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:54
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:4
+msgid "Export attachments to ZIP archive"
+msgstr ""
+
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:5
 msgid ""
 "Use export to copy feature attachments between different layers or to create "
 "a backup. The resulting ZIP archive will contain all of the attachments put "
@@ -90,47 +94,23 @@ msgid ""
 "separate JSON file."
 msgstr ""
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:64
-msgid "Export attachments to ZIP archive"
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:8
+msgid "Import attachments from ZIP archive"
 msgstr ""
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:82
-msgid "Back to resource"
-msgstr ""
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:84
-msgid "Close"
-msgstr ""
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:87
-msgid "The archive has been successfully imported."
-msgstr ""
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:89
-msgid "Attachments imported - {i}, skipped - {s}."
-msgstr ""
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:124
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:9
 msgid ""
 "Upload a ZIP archive to batch append attachments to existing features. An "
 "archive must contain directories named after feature IDs. Each directory can "
 "contain one or many attachments. Duplicates will be ignored."
 msgstr ""
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:133
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:12
 msgid "Delete existing attachments"
 msgstr ""
 
-#: nodepkg/attachment-form/AttachmentForm.tsx:158
-msgid "Import attachments from ZIP archive"
-msgstr ""
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:170
-msgid "Export"
-msgstr ""
-
-#: nodepkg/attachment-form/AttachmentForm.tsx:175
-msgid "Import"
+#: nodepkg/attachment-manage/AttachmentManageWidget.tsx:13
+msgid "Attachments imported - {i}, skipped - {s}."
 msgstr ""
 
 #: nodepkg/attachment-table/AttachmentTable.tsx:51
@@ -141,7 +121,7 @@ msgstr ""
 msgid "MIME type"
 msgstr "Tipo MIME"
 
-#: nodepkg/image-thumbnail/component/AttachmentPreviewToolbar.tsx:34
+#: nodepkg/image-thumbnail/component/AttachmentPreviewToolbar.tsx:36
 msgid "Toggle panorama viewer"
 msgstr ""
 
