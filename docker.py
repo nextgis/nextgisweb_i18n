@@ -17,8 +17,8 @@ ENV = "NEXTGISWEB__CORE__LOCALE__EXTERNAL_PATH"
 
 @AppImage.on_virtualenv.handler
 def on_virtualenv(event: AppImage.on_virtualenv) -> None:
+    event.env[ENV] = PTH
     if event.image.context.is_production():
-        event.arg[ENV] = PTH
         src = Path(__file__).parent
         copyfiles(git_ls_files(src), event.source / "nextgisweb_i18n", src)
 
